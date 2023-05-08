@@ -46,8 +46,8 @@ A Data Science Lab can be an effective tool for fostering and accelerate researc
 
 
 ***
+### Several world challenges that Data Science can help
 
-### Several world challenges that Data Science can help.
 
 <p style="text-align:center;">
 <img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabChallenges.png?raw=true" width=960>
@@ -58,7 +58,7 @@ Data science needs to consider data quality, interdisciplinary collaborations, e
 
 ***
 
-Created 04/23/2023; Updated 05-08-2023
+Created 04/23/2023; Updated 05/08/2023
 
 Carlos Lizárraga <br>
 Data Science Institute<br>
