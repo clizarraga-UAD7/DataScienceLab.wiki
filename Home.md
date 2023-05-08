@@ -1,9 +1,13 @@
-## UA DSI Data Lab.
+## UA DSI Data Science Lab.
 
-### (DRAFT)
+### (DRAFT) :construction:
+
+<p style="text-align:center;">
+<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabDSI.png?raw=true" width=960>
+</p>
 
 ***
-## Advantages of a Data Lab
+## Advantages of a Data Science Lab
 
 A Data Science Lab can improve research, provide career opportunities, facilitate industry partnerships, and encourage innovation and entrepreneurship.
 
