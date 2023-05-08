@@ -35,6 +35,11 @@ A Data Science Lab can be an effective tool for fostering and accelerate researc
 
 * _Training and Education_: A Data Science Lab can provide training and education opportunities for students, researchers, and faculty members. This can include workshops, seminars, and courses that focus on the latest data science techniques and tools.
 
+<p style="text-align:center;">
+<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabFocus.png?raw=true" width=640>
+</p>
+
+
 ***
 
 
