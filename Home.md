@@ -21,6 +21,11 @@ A Data Science Lab can be a valuable asset by providing a space for collaboratio
 <img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabGoals.png?raw=true" width=640>
 </p>
 
+
+<p style="text-align:center;">
+<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabPartnerships.png?raw=true" width=640>
+</p>
+
 ***
 
 A Data Science Lab can be an effective tool for fostering and accelerate research in applied Data Science by providing access to expertise, data, collaboration, advanced infrastructure, and training opportunities.
