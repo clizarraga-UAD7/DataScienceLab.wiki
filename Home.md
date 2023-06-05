@@ -44,7 +44,7 @@ The _DSLab_ can be an effective tool for fostering and accelerate research in ap
 
 * _Advanced Infrastructure_: The _DSLab_ can provide access to state-of-the-art computing infrastructure (CyVerse & HPC), which is necessary for carrying out large-scale data science projects. This infrastructure can include cloud computing platforms, high-performance computing clusters, and specialized hardware like GPUs.
 
-* _Training and Education_: The _DSLab_ can provide training and education opportunities for students, researchers, and faculty members. This can include workshops, seminars, and courses that focus on the latest data science techniques and tools.
+* _Training and Education_: The _DSLab_ can provide training and education opportunities for students, researchers, and faculty members. This can include internship programs, workshops, seminars, and courses that focus on the latest data science techniques and tools.
 
 * _Data Science Skills HR Pool_: The _DSLab_ can be a valuable DS human resources provider for research groups looking for skillful students.
 
@@ -53,8 +53,25 @@ The _DSLab_ can be an effective tool for fostering and accelerate research in ap
 <img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabFunctions.png?raw=true" width=960>
 </p>
 
+***
+
+## Potential Services Offered by the _Data Science Lab_
+
+Example of Data Science software tools development & consulting services that the _DSL_ can supply:
+
+* AI applications research software
+* Cloud based analytic tools
+* Data mining & analytics tools 
+* Data visualization tools 
+* Data protection & validation 
+* Deep Learning algorithms
+* Outlier data analytics
+* Time series analysis & forecasting 
+* Trainings and tutorials development
+
+
 <p style="text-align:center;">
-<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabFocus.png?raw=true" width=960>
+<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabTrends.png?raw=true" width=960>
 </p>
 
 
