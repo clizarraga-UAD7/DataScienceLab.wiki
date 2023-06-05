@@ -49,13 +49,22 @@ The _DSLab_ can be an effective tool for fostering and accelerate research in ap
 * _Data Science Skills HR Pool_: The _DSLab_ can be a valuable DS human resources provider for research groups looking for skillful students.
 
 
+
+
 <p style="text-align:center;">
 <img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabFunctions.png?raw=true" width=960>
 </p>
 
 ***
 
-## Potential Services Offered by the _Data Science Lab_
+## Areas of Focus and Potential Services Offered by the _Data Science Lab_
+
+
+<p style="text-align:center;">
+<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabTrends.png?raw=true" width=960>
+</p>
+
+
 
 Example of Data Science software tools development & consulting services that the _DSL_ can supply:
 
@@ -68,12 +77,6 @@ Example of Data Science software tools development & consulting services that th
 * Outlier data analytics
 * Time series analysis & forecasting 
 * Trainings and tutorials development
-
-
-<p style="text-align:center;">
-<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabTrends.png?raw=true" width=960>
-</p>
-
 
 
 ***
