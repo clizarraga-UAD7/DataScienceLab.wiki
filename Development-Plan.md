@@ -1,6 +1,10 @@
 
 ## Data Science Lab Planning
 
+<img src="https://unsplash.com/photos/pjAH2Ax4uWk" width=640>
+
+(Image credit: [Charles Deluvio](https://unsplash.com/photos/pjAH2Ax4uWk), Unsplash)
+
 ### Summary
 
 The DSI is launching the Data Science Lab (DSLab) in 3 months, to offer consulting services to the UA research community in Deep Learning applications.  
