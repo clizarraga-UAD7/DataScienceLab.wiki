@@ -1,7 +1,7 @@
 
 ## Data Science Lab Planning
 
-<img src="https://unsplash.com/photos/pjAH2Ax4uWk" width=640>
+<img src="https://images.unsplash.com/photo-1511376777868-611b54f68947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" width=640>
 
 (Image credit: [Charles Deluvio](https://unsplash.com/photos/pjAH2Ax4uWk), Unsplash)
 
@@ -43,6 +43,7 @@ A plan for training and skill development in deep learning tools and algorithms 
 - [] Establish the training program for the Fall 2023 semester
 - [] Develop a communication plan for the DSLab opening
 - [] Conduct a soft launch of the DSLab within the research community
+- [] Define DSLab consulting requests according common DSI procedures 
 - [] Conduct a trial run of the DSLab's consulting services
 ```
 
@@ -64,5 +65,24 @@ A plan for training and skill development in deep learning tools and algorithms 
 - Collaborate in a data science competition for the UA research community
 - Define required space for the DSLab team and services
 - Evaluate the DSLab success over the first year and plan future activities and growth
-- Participate/collaborate in formal programs for data science skills (DSF, R4R, FOSS, ...)  
+- Participate/collaborate in formal programs for data science skills (DSF, R4R, FOSS, ...)
+- Create a DSLab webpage promoting consulting services
+
+#### Specific activities
+
+- Participate in weekly Data Science Workshops:
+  - Python for Data Science
+  - Classical Machine Learning
+  - Data Science Tapas
+  - Prompt Engineering & AI Tools 
+- Create a knowledge base for assimilating _Deep Learning Applications_ (LLMs, HuggingFace, OpenCV, Fast.ai, PyTorch, TensorFlow, ...)
+- Create a collection of Jupyter Notebook cases in Deep Learning 
+- Launch a regular Deep Learning Applications workshops using CyVerse
+- Attend normal consultation requests by grad students & postdocs    
+
+***
+
+Created: 06/11/2023; Updated: 06/12/2023
+
+Carlos Lizárraga
 
