@@ -15,12 +15,14 @@ A general scheme for the launch of the new DSLab is needed and a detailed descri
 
 A plan for training and skill development in deep learning tools and algorithms is needed.  
 
-### Prior to the DSLab launch 
+### Phase 1 (0 - 3 months): Prior to the DSLab launch 
+
+This phase will focus on defining the scope of the DSLab, hiring a team, developing a training plan, establishing partnerships, developing policies and procedures, and launching the DSLab's consulting services.
 
 #### June 2023 
 ```
 - [] Define the scope of the DSLab 
-- [] Inquiry for funds needed to hire the 4 graduate students
+- [] Inquiry for funds needed to hire 4 graduate students and hire them
 - [] Develop a plan for training and skill development in deep learning libraries and algorithms
 - [] List possible collaboration partnerships within the UA research community
 - [] Define the goals and objectives of the DSLab
@@ -31,8 +33,8 @@ A plan for training and skill development in deep learning tools and algorithms 
 
 ```
 - [] Define the organizational structure and management team for the DSLab
-- [] Develop and finalize the DSLab policies and procedures
-- [] Define the governance policies for the DSLab
+- [] Develop and finalize the DSLab policies and procedures for its operation
+- [] Define the governance for the DSLab
 - [] Develop the infrastructure and equipment requirements for the DSLab
 - [] Define required physical space for the DSLab
 ```
@@ -47,6 +49,10 @@ A plan for training and skill development in deep learning tools and algorithms 
 - [] Conduct a trial run of the DSLab's consulting services
 ```
 
+### Phase 2 (3 - 6 months)
+
+This phase will focus on engaging with UA research community expanding services, conducting a review of performance, and expanding consulting services to other areas within data science.
+
 #### September 2023 - Official launch
 
 ```
@@ -55,7 +61,7 @@ A plan for training and skill development in deep learning tools and algorithms 
 - [] Establish the feedback mechanism to continuously improve DSLab's consulting services
 ```
 
-### First year operations plan
+### Phase 2 operations plan
 
 - Expand services to different groups in the research community
 - Engage in promotion activities of data science education in undergrad and graduate students
@@ -67,9 +73,7 @@ A plan for training and skill development in deep learning tools and algorithms 
 - Evaluate the DSLab success over the first year and plan future activities and growth
 - Participate/collaborate in formal programs for data science skills (DSF, R4R, FOSS, ...)
 - Create a DSLab webpage promoting consulting services
-- Create a knowledge base for assimilating _Deep Learning Applications_ (LLMs, HuggingFace, OpenCV, Fast.ai, PyTorch, TensorFlow, ...)
-- Create a collection of Jupyter Notebook cases in Deep Learning 
-- Launch an internal regular Deep Learning Applications workshops using CyVerse
+
 
 #### Specific services
 
@@ -78,7 +82,17 @@ A plan for training and skill development in deep learning tools and algorithms 
   - Classical Machine Learning
   - Data Science Tapas
   - Prompt Engineering & AI Tools 
-- Attend normal consultation requests by grad students & postdocs    
+- Attend normal consultation requests by grad students & postdocs  
+
+
+### Phase 3 (6 - 12 months)
+
+- Define DSLab trainings and tools in: Deep Learning theory, tools and algorithms
+- Create a knowledge base for assimilating _Deep Learning Applications_ (LLMs, HuggingFace, OpenCV, Fast.ai, PyTorch, TensorFlow, ...)
+- Create a collection of Jupyter Notebook cases/examples in Deep Learning 
+- Launch an internal regular Deep Learning Applications workshops using CyVerse
+
+  
 
 ***
 
