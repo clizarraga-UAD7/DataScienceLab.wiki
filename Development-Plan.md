@@ -1,0 +1,64 @@
+
+## Data Science Lab Planning
+
+### Summary
+
+The DSI is launching the Data Science Lab (DSLab) in 3 months, to offer consulting services to the UA research community in Deep Learning applications.  
+
+The DSLab will consist of a team of 2 Educators, plus a group of 4 graduate students that will collaborate on different research projects, in which they will use real-world data science tools and develop the necessary skills to go out and be inserted in new data science-related projects. 
+
+A general scheme for the launch of the new DSLab is needed and a detailed description of the timeline and tasks are required for the preparation and at least the first year of operations. 
+
+A plan for training and skill development in deep learning tools and algorithms is needed.  
+
+### Prior to the DSLab launch 
+
+#### June 2023 
+```
+- [] Define the scope of the DSLab 
+- [] Inquiry for funds needed to hire the 4 graduate students
+- [] Develop a plan for training and skill development in deep learning libraries and algorithms
+- [] List possible collaboration partnerships within the UA research community
+- [] Define the goals and objectives of the DSLab
+- [] Develop a promotional strategy to create awareness about the DSLab among the research community
+```
+
+#### July 2023
+
+```
+- [] Define the organizational structure and management team for the DSLab
+- [] Develop and finalize the DSLab policies and procedures
+- [] Define the governance policies for the DSLab
+- [] Develop the infrastructure and equipment requirements for the DSLab
+- [] Define required physical space for the DSLab
+```
+
+#### August 2023
+
+```
+- [] Establish the training program for the Fall 2023 semester
+- [] Develop a communication plan for the DSLab opening
+- [] Conduct a soft launch of the DSLab within the research community
+- [] Conduct a trial run of the DSLab's consulting services
+```
+
+#### September 2023 - Official launch
+
+```
+- [] Launch the DSLab's consulting services to the research community
+- [] Continue refining and improving the DSLab's training program based on feedback from the community
+- [] Establish the feedback mechanism to continuously improve DSLab's consulting services
+```
+
+### First year operations plan
+
+- Expand services to different groups in the research community
+- Engage in promotion activities of data science education in undergrad and graduate students
+- Conduct continuous review of the DSLab performance and identify areas for improvement
+- Expand the DSLab's consulting services to other areas of data science to include deep learning and AI applications
+- Continue promoting internships to increase student participation in the DSLab activities
+- Collaborate in a data science competition for the UA research community
+- Define required space for the DSLab team and services
+- Evaluate the DSLab success over the first year and plan future activities and growth
+- Participate/collaborate in formal programs for data science skills (DSF, R4R, FOSS, ...)  
+
