@@ -67,17 +67,17 @@ A plan for training and skill development in deep learning tools and algorithms 
 - Evaluate the DSLab success over the first year and plan future activities and growth
 - Participate/collaborate in formal programs for data science skills (DSF, R4R, FOSS, ...)
 - Create a DSLab webpage promoting consulting services
+- Create a knowledge base for assimilating _Deep Learning Applications_ (LLMs, HuggingFace, OpenCV, Fast.ai, PyTorch, TensorFlow, ...)
+- Create a collection of Jupyter Notebook cases in Deep Learning 
+- Launch an internal regular Deep Learning Applications workshops using CyVerse
 
-#### Specific activities
+#### Specific services
 
 - Participate in weekly Data Science Workshops:
   - Python for Data Science
   - Classical Machine Learning
   - Data Science Tapas
   - Prompt Engineering & AI Tools 
-- Create a knowledge base for assimilating _Deep Learning Applications_ (LLMs, HuggingFace, OpenCV, Fast.ai, PyTorch, TensorFlow, ...)
-- Create a collection of Jupyter Notebook cases in Deep Learning 
-- Launch a regular Deep Learning Applications workshops using CyVerse
 - Attend normal consultation requests by grad students & postdocs    
 
 ***
