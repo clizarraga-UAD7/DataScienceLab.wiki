@@ -1,4 +1,4 @@
-## UA DSI Data Science Lab.
+## UA DSI Data Science Lab (Data+ Lab).
 
 ### (DRAFT) :construction:
 
