@@ -6,6 +6,8 @@ These laboratories focus on developing new techniques and tools, with a strong e
 
 List of some DSL:
 
+* [UC Davis Data Lab](https://datalab.ucdavis.edu/)
+
 * [Laboratory for Innovation Science at Harvard (LISH)](https://lish.harvard.edu/data-science)
    * [Crowdsourcing & Open Innovation](https://lish.harvard.edu/crowdsourcing)
    * [Data Science & AI Development](https://lish.harvard.edu/data-science)
