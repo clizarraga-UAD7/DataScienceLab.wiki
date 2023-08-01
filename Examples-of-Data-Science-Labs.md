@@ -37,4 +37,9 @@ List of some DSL:
 
 ***
 Updated: 04/30/2023 <br>
+
 Carlos Lizárraga
+
+University of Arizona. Data Science Institute, 2023.
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
