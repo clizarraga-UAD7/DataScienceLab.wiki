@@ -9,6 +9,8 @@
 ***
 ## Introduction 
 
+A Data Lab is a designated data science system that is intended to uncover all that your data has to offer. As a space that facilitates data science and accelerates data experimentation. 
+
 ### Advantages of the _Data Science Lab_ at the University of Arizona
 
 The _Data Science Lab (DSLab)_ can improve research, provide career opportunities, facilitate industry partnerships, and encourage innovation and entrepreneurship at our University.
