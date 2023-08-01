@@ -24,7 +24,7 @@ NeRF has recently become a significant development in the field of Computer Visi
 
 ## Other topics of Machine Learning
 
-* [Federated Learning](https://research.ibm.com/blog/what-is-federated-learning). Federated learning is a machine learning technique that trains an algorithm using multiple independent sessions, each using its own dataset. It's also known as collaborative learning.
+* [Federated Learning](https://en.wikipedia.org/wiki/Federated_learning). Federated learning is a machine learning technique that trains an algorithm using multiple independent sessions, each using its own dataset. It's also known as collaborative learning.
 
 ***
 
