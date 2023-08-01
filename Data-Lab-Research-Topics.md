@@ -1,4 +1,8 @@
-The Data Lab pursues training & skill development of grad students in the following subfields of Deep Learning (Computer Vision and Pattern Recognition, Large Language Models, and others):
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Artificial_Inteligence.png/640px-Artificial_Inteligence.png" width=640>
+
+The Data Lab pursues training & skill development of grad students in the following subfields of Machine Learning
+
+## Deep Learning 
 
 * [_Generative AI for Vision: Diffusion Models and GANs_](https://towardsai.net/p/machine-learning/diffusion-models-vs-gans-vs-vaes-comparison-of-deep-generative-models). Generative AI is a category of AI models and tools that can create new content using existing data. It uses machine learning algorithms to learn from existing content and generate new, realistic artifacts that reflect the characteristics of the training data. Generative AI can produce a variety of novel content, such as images, video, music, speech, text, software code, and product designs.
 Generative adversarial networks (GANs) are algorithmic architectures that use two neural networks to generate new, synthetic instances of data that can pass for real data. They are used widely in image generation, video generation, and voice generation.
@@ -16,6 +20,11 @@ NeRF has recently become a significant development in the field of Computer Visi
 * [_Object Detection and Segmentation_](https://www.oreilly.com/library/view/practical-machine-learning/9781098102357/ch04.html). Object detection is a computer vision technique that identifies and locates objects in an image or video. Object detection finds bounding boxes around objects and classifies them. For example, in autonomous driving, detection identifies specific objects like pedestrians and vehicles.
 
 * [Vision Transformers - ViT](https://en.wikipedia.org/wiki/Vision_transformer). A vision transformer (ViT) is a deep learning model that uses transformers to process images for tasks such as image recognition, classification, and object detection. The model breaks down an image into patches, processes them using transformers, and aggregates the information for classification or object detection.
+
+
+## Other topics of Machine Learning
+
+* [Federated Learning](). Federated learning is a machine learning technique that trains an algorithm using multiple independent sessions, each using its own dataset. It's also known as collaborative learning.
 
 ***
 
