@@ -4,6 +4,7 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 
 ## Newsletters
 
+* [Data Science Weekly](https://datascienceweekly.substack.com/)
 * [Deep Learning Weekly](https://www.deeplearningweekly.com)
 
 ## Medium Publications
