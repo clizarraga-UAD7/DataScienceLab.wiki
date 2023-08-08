@@ -13,12 +13,25 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 * [Towards AI](https://pub.towardsai.net) | ([Editorial Team](https://towardsai.medium.com))
 * [Towards Data Science](https://towardsdatascience.com)
 
-## Courses
+## Recommended Courses
 
-* [DeepLearning.AI](https://www.deeplearning.ai/short-courses/)
+* [All courses at DeepLearning.AI](https://www.deeplearning.ai/short-courses/)
+* [ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
+* [Building Systems with the ChatGPT API](https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/)
+* [LangChain for LLM Application Development](https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/)
+* [LangChain: Chat with Your Data](https://www.deeplearning.ai/short-courses/langchain-chat-with-your-data/)
+* [Building Generative AI Applications with Gradio](https://www.deeplearning.ai/short-courses/building-generative-ai-applications-with-gradio/)
 
+## More Learning Resources 
+
+* [UA Data Science Trainings](https://workshops-uad7.github.io/)
+* [General Data Science Learning Wiki](https://github.com/ua-data7/LearningResources/wiki) 
 
 ***
+
+Created: 08/06/2023
+
+Updated: 08/08/2023
 
 Carlos Lizárraga
 
