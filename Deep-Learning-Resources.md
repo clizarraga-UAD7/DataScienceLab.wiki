@@ -2,6 +2,10 @@
 
 Here we gather a list of digital resources to try to keep track of Depp Learning (DL) advances.
 
+## DL Training Resources
+
+* [Deep Learning Wiki](https://github.com/clizarraga-UAD7/DeepLearning/wiki)
+
 ## Newsletters
 
 * [Data Science Weekly](https://datascienceweekly.substack.com/)
