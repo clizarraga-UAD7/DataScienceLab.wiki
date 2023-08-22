@@ -17,7 +17,14 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 * [Towards AI](https://pub.towardsai.net) | ([Editorial Team](https://towardsai.medium.com))
 * [Towards Data Science](https://towardsdatascience.com)
 
+## Substack
+
+* [Ahead of AI](https://substack.com/@rasbt). Sebastian Raschka.
+* [Ahead of AI #10: **State of Computer Vision 2023**](https://magazine.sebastianraschka.com/p/ahead-of-ai-10-state-of-computer). Sebastian Raschka. 
+
 ## Recommended Courses
+
+### LLMs
 
 * [All courses at DeepLearning.AI](https://www.deeplearning.ai/short-courses/)
 * [ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
@@ -25,6 +32,10 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 * [LangChain for LLM Application Development](https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/)
 * [LangChain: Chat with Your Data](https://www.deeplearning.ai/short-courses/langchain-chat-with-your-data/)
 * [Building Generative AI Applications with Gradio](https://www.deeplearning.ai/short-courses/building-generative-ai-applications-with-gradio/)
+
+### Deep Learning
+
+* [Deep Learning Fundamentals](https://lightning.ai/courses/deep-learning-fundamentals/). Sebastian Raschka. Lightning AI.
 
 ## More Learning Resources 
 
