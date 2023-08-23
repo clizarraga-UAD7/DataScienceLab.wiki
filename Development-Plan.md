@@ -92,11 +92,17 @@ This phase will focus on engaging with UA research community expanding services,
 - Create a collection of Jupyter Notebook cases/examples in Deep Learning 
 - Launch an internal regular Deep Learning Applications workshops using CyVerse
 
+
+***
+
+## References
+
+* [Hiring, Managing, and Retaining Data Scientists and Research Software Engineers in Academia: A Career Guidebook from ADSA and US-RSE](https://zenodo.org/record/8274378), Van Tuyl, Steve Editor. August 18, 2023.
   
 
 ***
 
-Created: 06/11/2023; Updated: 06/12/2023
+Created: 06/11/2023; Updated: 06/23/2023
 
 Carlos Lizárraga
 
