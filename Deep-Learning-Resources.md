@@ -36,7 +36,7 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 
 ### Machine Learning & Deep Learning
 
-* [Introduction to Machine Learning] (Python). Sebastian Raschka, 2021.  
+* [Introduction to Machine Learning](https://sebastianraschka.com/blog/2021/ml-course.html) (Python). Sebastian Raschka, 2021.  
 * [Introduction to Deep Learning](https://sebastianraschka.com/blog/2021/dl-course.html) (PyTorch). Sebastian Raschka, 2021. 
 * [Deep Learning Fundamentals](https://lightning.ai/courses/deep-learning-fundamentals/) (PyTorch Lightning). Sebastian Raschka. Lightning AI, 2023.
 * [Deep Learning in Computer Vision](https://www.eecs.yorku.ca/~kosta/Courses/EECS6322/). Kosta Derpanis.
