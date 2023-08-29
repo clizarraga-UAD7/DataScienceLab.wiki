@@ -71,6 +71,30 @@ Additional skills helpful for research software engineers:
 
 ***
 
+## Types of Professional Development
+
+Professional development is essential for Data Scientists (DS) and Research Software Engineers (RSE) because the nature of the fields.  Both DS and RSE are extremely fast moving fields. The state of the art is continuously changing.
+
+* Formal Continuous Education (technical and soft skills)
+* Technical Skills Training (projects, collaborations, co-learning)
+* Professional Skills(leadership, management, interpersonal communications)
+* Teaching and Mentoring Skills (teaching small workshops)
+* Mentorship or Apprenticeship (collaborative, evidence based)
+ * Traditional mentorship
+ * Peer and Near-peer mentorship
+ * Group mentoring
+
+## Teams
+
+* Project based
+* Thematic based
+* Expertise based
+
+
+
+
+***
+
 Created: 08/28/2023;  Updated: 08/28/2023
 
 Carlos Lizárraga
