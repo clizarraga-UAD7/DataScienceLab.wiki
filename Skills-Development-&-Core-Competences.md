@@ -102,7 +102,65 @@ Professional development is essential for Data Scientists (DS) and Research Soft
 * Thematic based
 * Expertise based
 
+***
 
+## Project Introduction:
+
+Introduce the need for skilled data scientists and research software engineers.
+
+Emphasize the importance of computational and analytical skills in research domains.
+
+### Program Overview:
+
+Describe the 12-week project-based workshop structure.
+
+Highlight the focus on experiential learning for skill development.
+
+#### Learning Goals:
+
+- Develop programming proficiency in Python.
+- Gain expertise in data analysis, including regression, classification, clustering, and time-series analysis [[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8274472/)][[3](https://www.techtarget.com/searchbusinessanalytics/definition/data-mining)].
+- Master machine learning techniques, emphasizing classification and sentiment analysis [[2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8274472/)].
+- Cultivate communication and problem-solving skills.
+
+#### Workshop Syllabus:
+
+**Weeks 1-4: Data Science Fundamentals**
+
+- Introduction to data science and its applications [[1](https://www.techtarget.com/searchenterpriseai/definition/data-science)][[5](https://guide.berkeley.edu/undergraduate/degree-programs/data-science/)].
+- Python programming basics and data manipulation.
+- Exploratory data analysis and visualization.
+- Regression and classification techniques.
+
+
+**Weeks 5-8: Machine Learning and Analytics**
+
+- Advanced Python programming for analytics.
+- Time-series analysis and forecasting.
+- Unsupervised learning: clustering and association analysis.
+- Introduction to natural language processing and sentiment analysis.
+
+
+**Weeks 9-12: Research Software Engineering**
+
+- Software development principles and best practices.
+- Version control with Git and collaboration on code.
+- Building research software tools and libraries.
+- Final projects integrating data science and software engineering skills.
+
+**Assessment and Evaluation:**
+
+- Regular quizzes and coding exercises to assess comprehension.
+- Mid-term and final projects demonstrating data science and software engineering integration.
+- Peer evaluations and self-assessment for collaborative skills.
+
+**Budget and Resources:**
+
+- Itemize costs for faculty, guest speakers, software licenses, and project materials.
+
+#### References:
+- Draw from the provided context and references to demonstrate alignment with industry standards and academic research [[4](https://hdsr.mitpress.mit.edu/pub/6wx0qmkl)][[6](https://www.mdpi.com/2504-2289/7/2/62)].
+- Tailor the proposal to your institution's needs, leveraging the provided context and references to ensure a robust training program for future data scientists and research software engineers.
 
 
 ***
