@@ -1,10 +1,12 @@
-## Deep Learning 
+## Training in Deep Learning 
 
 <img src="https://images.unsplash.com/photo-1692606526113-3d8a3f9c3285?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1931&q=80" width=480>
 
 ***
 
-## Foundational Deep Learning 
+## Deep Learning 
+
+Suggested 6-month syllabus for a Deep Learning training workshop based on Sebastian Raschka's course notes, using Python and PyTorch, suitable for graduate students
 
 ### Month 1-2: Foundations of Deep Learning
 
@@ -31,7 +33,6 @@
 1. Object Detection and Localization using CNNs
 1. Applying Deep Learning to Tabular Data: Regression and Classification
 1. Final Project: Choose a Real-World Problem and Design a Deep Learning Solution
-
 1. Showcase and Presentation of Final Projects
 
 ## References
@@ -39,6 +40,8 @@
 1. [Introduction to Deep Learning](https://sebastianraschka.com/blog/2021/dl-course.html)
 2. [Machine Learning with PyTorch and Scikit-Learn](https://sebastianraschka.com/blog/2022/ml-pytorch-book.html)
 3. [Introduction to Deep Learning and Generative](https://pages.stat.wisc.edu/~sraschka/teaching/stat453-ss2021/)
+4. [Sebastian Raschka Github](https://github.com/rasbt)
+5. [Dive into Deep Learning](https://d2l.ai/index.html). Zhang, Aston and Lipton, Zachary C. and Li, Mu and Smola, Alexander J., Cambridge University Press (2023). 
 
 ***
 
