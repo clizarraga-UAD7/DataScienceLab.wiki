@@ -162,6 +162,11 @@ Highlight the focus on experiential learning for skill development.
 - Draw from the provided context and references to demonstrate alignment with industry standards and academic research [[4](https://hdsr.mitpress.mit.edu/pub/6wx0qmkl)][[6](https://www.mdpi.com/2504-2289/7/2/62)].
 - Tailor the proposal to your institution's needs, leveraging the provided context and references to ensure a robust training program for future data scientists and research software engineers.
 
+***
+
+## References
+
+* [Hiring, Managing, and Retaining Data Scientists and Research Software Engineers in Academia: A Career Guidebook from ADSA and US-RSE](https://zenodo.org/record/8274378)
 
 ***
 
