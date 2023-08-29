@@ -1,5 +1,9 @@
 ## Data Scientists & Research Software Engineers Core Competencies
 
+<img src="https://images.unsplash.com/photo-1655721532356-e9a529d403c6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" width=640>
+
+***
+
 **Data scientists** and **research software engineers** share core competencies such as _programming_, _data analysis_, _machine learning_, _communication_, and _problem-solving skills_. They use these skills to develop and deploy data science and machine learning models, analyze data, and build and maintain software applications.
 
 ***
