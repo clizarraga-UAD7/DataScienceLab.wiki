@@ -80,9 +80,9 @@ Professional development is essential for Data Scientists (DS) and Research Soft
 * Professional Skills(leadership, management, interpersonal communications)
 * Teaching and Mentoring Skills (teaching small workshops)
 * Mentorship or Apprenticeship (collaborative, evidence based)
- - Traditional mentorship
- - Peer and Near-peer mentorship
- - Group mentoring
+   - Traditional mentorship
+   - Peer and Near-peer mentorship
+   - Group mentoring
 
 ## Teams
 
