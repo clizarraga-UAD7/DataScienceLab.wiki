@@ -2,13 +2,25 @@
 
 <img src="https://images.unsplash.com/photo-1655721532356-e9a529d403c6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" width=640>
 
-***
-
-**Data scientists** and **research software engineers** share core competencies such as _programming_, _data analysis_, _machine learning_, _communication_, and _problem-solving skills_. They use these skills to develop and deploy data science and machine learning models, analyze data, and build and maintain software applications.
 
 ***
 
-Data scientists and research software engineers share the following similarities:
+The US Bureau of Labor Statistics projects a [36% increase in _Data Scientist_ positions nationwide](https://www.bls.gov/ooh/math/data-scientists.htm) over the next
+decade; and a [25% increase for _Software Engineers_](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm), over the same period of time. 
+
+The increasing demand for professionals in the fields of data science and software engineering necessitates academic administrators to assess the opportunities and address the challenges related to producing, attracting, and retaining students, faculty, and staff who work in these areas.
+
+_Data scientists_ use computational and mathematical tools to create workflows for analyzing data and generating knowledge in a specific research domain (e.g., medicine, wildlife biology, political science). _Research software engineers_ design, develop, maintain, and extend software to support, enable, and accelerate research.
+
+_Data scientists_ and _research software engineers_ share core competencies such as _programming_, _data analysis_, _machine learning_, _communication_, and _problem-solving skills_. They use these skills to develop and deploy data science and machine learning models, analyze data, and build and maintain software applications.
+
+Research is about discovering new knowledge and inherently involves figuring out how to do things for the first time. Therefore, there are significant differences between research software engineers and academic data scientists who are part of the institution's research enterprise, and information technology professionals and data analysts who support an institution's business functions.
+
+The research environment often requires individuals with a broader knowledge base in software engineering or data science. These individuals must be comfortable using cutting-edge technologies and must be able to identify unexpected applications for these technologies. They should also be interested in learning about domain science to develop tools and pipelines that are fit for use and purpose in an environment with ambiguous requirements. These factors explain why many successful research software engineers and academic data scientists started as domain scientists who discovered a passion and mindset for these roles, which are focused on enabling scientific discovery.
+
+***
+
+_Data scientists_ and _research software engineers_ share the following similarities:
 
 - Both need strong programming skills in Python and R.
 - Both utilize data analysis and machine learning to uncover insights.
