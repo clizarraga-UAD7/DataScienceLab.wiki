@@ -41,12 +41,17 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 * [Deep Learning Fundamentals](https://lightning.ai/courses/deep-learning-fundamentals/) (PyTorch Lightning). Sebastian Raschka. Lightning AI, 2023.
 * [Deep Learning in Computer Vision](https://www.eecs.yorku.ca/~kosta/Courses/EECS6322/). Kosta Derpanis.
 
-### Small hands-on projects
+## Other
+
+* [Machine Learning Mastery (blog w/code)](https://machinelearningmastery.com/blog/)
+* [Facebook page: Data Science](https://www.facebook.com/profile.php?id=100084172909087)
+
+## Small hands-on projects
 
 * [7 Projects Built with Generative AI](https://www.kdnuggets.com/2023/08/7-projects-built-generative-ai.html)
+* [A Beginner’s Guide to LLM Fine-Tuning](https://towardsdatascience.com/a-beginners-guide-to-llm-fine-tuning-4bae7d4da672)
 * [How to QA your PDF file and Evaluate Model Performance using Langchain and OpenAI](https://medium.com/@Stan_DS/how-to-qa-your-pdf-file-and-evaluate-llm-performance-using-langchain-and-openai-b89fdf111cc8). 
-
-
+* [Run Llama 2 on your own Mac using LLM and Homebrew](https://simonwillison.net/2023/Aug/1/llama-2-mac/)
 ## More Learning Resources 
 
 * [UA Data Science Trainings](https://workshops-uad7.github.io/)
@@ -56,7 +61,7 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 
 Created: 08/06/2023
 
-Updated: 09/01/2023
+Updated: 09/03/2023
 
 Carlos Lizárraga
 
