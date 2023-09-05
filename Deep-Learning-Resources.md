@@ -45,6 +45,7 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 
 * [Machine Learning Mastery (blog w/code)](https://machinelearningmastery.com/blog/)
 * [Facebook page: Data Science](https://www.facebook.com/profile.php?id=100084172909087)
+* [Facebook group: Deep Learning](https://www.facebook.com/groups/DeepLearnng)
 
 ## Small hands-on projects
 
@@ -52,6 +53,7 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 * [A Beginner’s Guide to LLM Fine-Tuning](https://towardsdatascience.com/a-beginners-guide-to-llm-fine-tuning-4bae7d4da672)
 * [How to QA your PDF file and Evaluate Model Performance using Langchain and OpenAI](https://medium.com/@Stan_DS/how-to-qa-your-pdf-file-and-evaluate-llm-performance-using-langchain-and-openai-b89fdf111cc8). 
 * [Run Llama 2 on your own Mac using LLM and Homebrew](https://simonwillison.net/2023/Aug/1/llama-2-mac/)
+
 ## More Learning Resources 
 
 * [UA Data Science Trainings](https://workshops-uad7.github.io/)
