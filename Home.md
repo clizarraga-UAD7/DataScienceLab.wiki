@@ -1,8 +1,8 @@
-## UA DSI Data Science Lab (_data+lab_).
+## University of Arizona Data Lab.
 
 
 <p style="text-align:center;">
-<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabDSI.png?raw=true" width=960>
+<img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/UADLSquareLogo.png?raw=true" width=300>
 </p>
 
 ***
@@ -10,21 +10,21 @@
 
 A Data Lab is a designated data science system that is intended to uncover all that your data has to offer. As a space that facilitates data science and accelerates data experimentation. 
 
-### Advantages of the _Data Science Lab_ at the University of Arizona
+### Advantages of the _Data Lab_ at the University of Arizona
 
-The _Data Science Lab (data+lab)_ can improve research, provide career opportunities, facilitate industry partnerships, and encourage innovation and entrepreneurship at our University.
+The _University of Arizona Data Lab (UA Data Lab)_ can improve research, provide career opportunities, facilitate industry partnerships, and encourage innovation and entrepreneurship at our University.
 
 * _Improved Research_: Help researchers to explore new ideas and develop innovative solutions to complex problems. This can lead to breakthroughs in areas like healthcare, finance, and social science.
 
-* _Career Opportunities_: The _data+lab_ can provide students with hands-on experience in data science, which can improve their job prospects upon graduation.
+* _Career Opportunities_: The _UA Data Lab_ can provide students with hands-on experience in data science, which can improve their job prospects upon graduation.
 
-* _Industry Partnerships_: The _data+lab_ can facilitate partnerships with industry partners, which can lead to new research opportunities, funding, and internships for students.
+* _Industry Partnerships_: The _UA Data Lab_ can facilitate partnerships with industry partners, which can lead to new research opportunities, funding, and internships for students.
 
-* _Innovation_: The _data+lab_ can encourage innovation and entrepreneurship by providing a space for students and researchers to explore new ideas and develop new applications.
+* _Innovation_: The _UA Data Lab_ can encourage innovation and entrepreneurship by providing a space for students and researchers to explore new ideas and develop new applications.
 
 ## Goals and Objectives
 
-The _data+lab_ can be a valuable asset by providing a space for collaboration, research, and innovation in the field of data science.
+The _UA Data Lab_ can be a valuable asset by providing a space for collaboration, research, and innovation in the field of data science.
 
 <p style="text-align:center;">
 <img src="https://github.com/clizarraga-UAD7/DataScienceLab/blob/main/images/DataLabGoals.png?raw=true" width=960>
@@ -37,27 +37,27 @@ The _data+lab_ can be a valuable asset by providing a space for collaboration, r
 
 ***
 
-## The _Data Science Lab_ Programs & Services
+## The _UA Data Lab_ Programs & Services
 
-Programs and services that would be offered by the _data+lab_. These programs could include courses, workshops, research opportunities, and internships.
+Programs and services that would be offered by the _UA Data Lab_. These programs could include courses, workshops, research opportunities, and internships.
 
-### The _Data Science Lab_ Functions & Outreach Activities
+### The _UA Data Lab_ Functions & Outreach Activities
 
-The _data+lab_ can be an effective tool for fostering and accelerate research in applied Data Science by providing access to expertise, data, collaboration, advanced infrastructure, and training opportunities.
+The _UA Data Lab_ can be an effective tool for fostering and accelerate research in applied Data Science by providing access to expertise, data, collaboration, advanced infrastructure, and training opportunities.
 
-* _Access to Expertise_: The _data+lab_ can provide expertise and resources for complex data science projects and can be shared with students, researchers, and faculty members. 
+* _Access to Expertise_: The _UA Data Lab_ can provide expertise and resources for complex data science projects and can be shared with students, researchers, and faculty members. 
 
-* _Access to Data_: The _data+lab_ can provide access to a wide variety of datasets that are often difficult to acquire. These data sources can include both structured and unstructured data, which can be used to develop innovative data science applications.
+* _Access to Data_: The _UA Data Lab_ can provide access to a wide variety of datasets that are often difficult to acquire. These data sources can include both structured and unstructured data, which can be used to develop innovative data science applications.
 
-* _Collaboration with other departments and institutions_: The _data+lab_ can foster collaboration between researchers, students, and industry partners. This collaboration can lead to new ideas, insights, and techniques that can be used to solve complex data science problems.
+* _Collaboration with other departments and institutions_: The _UA Data Lab_ can foster collaboration between researchers, students, and industry partners. This collaboration can lead to new ideas, insights, and techniques that can be used to solve complex data science problems.
 
-* _Industry Partnerships_: The _data+lab_ could partner with industry to provide students with internships and other opportunities to gain real-world experience.
+* _Industry Partnerships_: The _UA Data Lab_ could partner with industry to provide students with internships and other opportunities to gain real-world experience.
 
-* _Advanced Infrastructure_: The _data+lab_ can provide access to state-of-the-art computing infrastructure (CyVerse & HPC), which is necessary for carrying out large-scale data science projects. This infrastructure can include cloud computing platforms, high-performance computing clusters, and specialized hardware like GPUs.
+* _Advanced Infrastructure_: The _UA Data Lab_ can provide access to state-of-the-art computing infrastructure (CyVerse & HPC), which is necessary for carrying out large-scale data science projects. This infrastructure can include cloud computing platforms, high-performance computing clusters, and specialized hardware like GPUs.
 
-* _Training and Continuous Education_: The _data+lab_ can provide training and education opportunities for students, researchers, faculty members and professionals. This can include internship programs, workshops, seminars, and courses that focus on the latest data science techniques and tools.
+* _Training and Continuous Education_: The _UA Data Lab_ can provide training and education opportunities for students, researchers, faculty members and professionals. This can include internship programs, workshops, seminars, and courses that focus on the latest data science techniques and tools.
 
-* _Data Science Skills HR Pool_: The _data+lab_ can be a valuable DS human resources provider for research groups looking for skillful students.
+* _Data Science Skills HR Pool_: The _UA Data Lab_ can be a valuable DS human resources provider for research groups looking for skillful students.
 
 
 
@@ -68,7 +68,7 @@ The _data+lab_ can be an effective tool for fostering and accelerate research in
 
 ***
 
-## Areas of Focus and Potential Services Offered by the _Data Science Lab_
+## Areas of Focus and Potential Services Offered by the _UA Data Lab_
 
 
 <p style="text-align:center;">
