@@ -107,6 +107,6 @@ Created 04/23/2023; Updated 06/05/2023
 
 Carlos Lizárraga <br>
 
-University of Arizona. Data Science Institute, 2023.
+University of Arizona [Data Lab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2023.
 
 [<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
