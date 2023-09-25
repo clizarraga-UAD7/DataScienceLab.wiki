@@ -24,8 +24,10 @@
 | Name |
 | :-- |
 | Michele Cosi |
+| Jeff Gillan |
 | Carlos Lizárraga |
 | Mithun Paul |
+
 
 
 **Students**
@@ -33,11 +35,13 @@
 | Initials | Name |
 | :--: | :-- |
 | AP | Ankit |
-| AG | Atharva |
+| AG | Atharva (*) |
 | BH | Brenda |
+| EF | Eric |
 | LE | Linda |
 | MK | Megh |
 | MW | Mario |
+| PL | Patrick|
 
 ***
 
