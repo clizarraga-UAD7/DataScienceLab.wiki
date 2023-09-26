@@ -28,24 +28,37 @@
 | Carlos Lizárraga |
 | Mithun Paul |
 
+**Associate members**
 
+| Name |
+|:-- |
+| Shravan Aras |
+| Andrew Bennett  |
+| Lei Cao |
+| Greg Chism|
+| Angela Cruze | 
+| Hagan Franks |
+| Iqbal Hussein |
+| Nirav Merchant |
+| Enrique Noriega |
+| Tyson Swetnam |
 
 **Students**
 
 | Initials | Name |
 | :--: | :-- |
-| AP | Ankit |
-| AG | Atharva (*) |
-| BH | Brenda |
-| EF | Eric |
-| LE | Linda |
-| MK | Megh |
-| MW | Mario |
-| PL | Patrick|
+| AP | Ankit Pal|
+| AG | Atharva Goel (*) |
+| BH | Brenda Huppenthal|
+| EF | Eric Fingalson|
+| LE | Linda Engelman|
+| MK | Megh Krishnaswamy|
+| MW | Mario Weiler |
+| PL | Patrick Lohr|
 
 ***
 
-Created: 08/28/2023;  Updated: 09/05/2023
+Created: 08/28/2023;  Updated: 09/26/2023
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
