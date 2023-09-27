@@ -1,0 +1,20 @@
+
+<img src="https://images.unsplash.com/photo-1692607334484-40e695e364e6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1932&q=80" width=840>
+
+(Image credit: [Deep Mind, Unsplash.com](https://unsplash.com/photos/a-group-of-different-colored-toothbrushes-sitting-on-top-of-a-table-kWI6UDo3-BQ))
+
+***
+
+### Planned UA Data Lab Workshops 
+
+* [Workshops Fall 2023](https://hackmd.io/TewpmA75RY2YP1tsdDFQhQ?view)
+
+
+***
+
+Carlos Lizárraga, [Data Lab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, University of Arizona.
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
+
