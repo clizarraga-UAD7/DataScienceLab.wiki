@@ -51,14 +51,15 @@
 | AG | Atharva Goel (*) |
 | BH | Brenda Huppenthal|
 | EF | Eric Fingalson|
-| LE | Linda Engelman|
+| LE | Linda Engelman (*)|
 | MK | Megh Krishnaswamy|
 | MW | Mario Weiler |
 | PL | Patrick Lohr|
 
+(*) HS/undergrad students
 ***
 
-Created: 08/28/2023;  Updated: 09/26/2023
+Created: 08/28/2023;  Updated: 09/27/2023
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
