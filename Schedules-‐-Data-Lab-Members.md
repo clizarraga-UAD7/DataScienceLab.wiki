@@ -53,7 +53,7 @@
 | EF | Eric Fingalson|
 | LE | Linda Engelman (*)|
 | MK | Megh Krishnaswamy|
-| MW | Mario Weiler |
+| MW | Mario Weiler (*)|
 | PL | Patrick Lohr|
 
 (*) HS/undergrad students
