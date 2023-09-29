@@ -19,6 +19,8 @@ NeRF has recently become a significant development in the field of Computer Visi
 
 * [_Object Detection and Segmentation_](https://www.oreilly.com/library/view/practical-machine-learning/9781098102357/ch04.html). Object detection is a computer vision technique that identifies and locates objects in an image or video. Object detection finds bounding boxes around objects and classifies them. For example, in autonomous driving, detection identifies specific objects like pedestrians and vehicles.
 
+* [_Physics Informed Neural Networks - PINN_](https://en.wikipedia.org/wiki/Physics-informed_neural_networks). Physics-informed neural networks (PINNs) are a powerful deep learning framework that incorporates knowledge of physical laws into neural network models. These networks are particularly useful in solving problems where physical principles play a crucial role. 
+
 * [_Vision Transformers - ViT_](https://en.wikipedia.org/wiki/Vision_transformer). A vision transformer (ViT) is a deep learning model that uses transformers to process images for tasks such as image recognition, classification, and object detection. The model breaks down an image into patches, processes them using transformers, and aggregates the information for classification or object detection.
 
 
@@ -28,7 +30,7 @@ NeRF has recently become a significant development in the field of Computer Visi
 
 ***
 
-Updated: 08/01/2023. Carlos Lizárraga.
+Updated: 09/29/2023. Carlos Lizárraga.
 
 University of Arizona. Data Science Institute, 2023.
 
