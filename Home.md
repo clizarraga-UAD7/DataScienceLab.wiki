@@ -77,7 +77,7 @@ The _UArizona Data Lab_ can be an effective tool for fostering and accelerate re
 
 
 
-Example of Data Science software tools development & consulting services that the _DSL_ can supply:
+Example of Data Science software tools development & consulting services that the _UArizona Data Lab_ can supply:
 
 * AI applications research software
 * Cloud based analytic tools
@@ -103,7 +103,7 @@ Data science needs to consider data quality, interdisciplinary collaborations, e
 
 ***
 
-Created 04/23/2023; Updated 06/05/2023
+Created 04/23/2023; Updated 09/29/2023
 
 Carlos Lizárraga <br>
 
