@@ -54,6 +54,12 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 * [How to QA your PDF file and Evaluate Model Performance using Langchain and OpenAI](https://medium.com/@Stan_DS/how-to-qa-your-pdf-file-and-evaluate-llm-performance-using-langchain-and-openai-b89fdf111cc8). 
 * [Run Llama 2 on your own Mac using LLM and Homebrew](https://simonwillison.net/2023/Aug/1/llama-2-mac/)
 
+
+## HPC Resources
+
+* [PSC: Interoperable Workflows Using Workflow Management Systems and Singularity Containers Program](https://docs.google.com/document/d/13m6U0SyaESF2WHyAHgOOGwDCDp7EPDRLfz-uB-2XYFg/edit#heading=h.lw2l7nwh8f67)
+* [PSC: Elevating Scientific Computing with Singularity Containers](https://hackmd.io/@icaoberg/SkeHG6Kxa)
+
 ## More Learning Resources 
 
 * [UA Data Science Trainings](https://workshops-uad7.github.io/)
