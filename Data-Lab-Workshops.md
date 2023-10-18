@@ -7,12 +7,14 @@
 
 ### Planned UA Data Lab Workshops 
 
-* [Workshops Fall 2023](https://hackmd.io/TewpmA75RY2YP1tsdDFQhQ?view)
+* [Workshops Wiki](https://github.com/ua-datalab/Workshops/wiki)
+* [Deep Learning Workshops Wiki](https://github.com/ua-datalab/DLWorkshops/wiki)
+* [Workshops Plan for Fall 2023](https://hackmd.io/TewpmA75RY2YP1tsdDFQhQ?view)
 
 
 ***
 
-Carlos Lizárraga, [Data Lab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, University of Arizona.
+[UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
