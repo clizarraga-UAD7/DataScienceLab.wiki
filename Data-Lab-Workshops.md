@@ -5,9 +5,9 @@
 
 ***
 
-### Planned UA Data Lab Workshops 
+### UArizona Data Lab Workshops 
 
-* [Workshops Wiki](https://github.com/ua-datalab/Workshops/wiki)
+* [Data Science Workshops Wiki](https://github.com/ua-datalab/Workshops/wiki)
 * [Deep Learning Workshops Wiki](https://github.com/ua-datalab/DLWorkshops/wiki)
 * [Workshops Plan for Fall 2023](https://hackmd.io/TewpmA75RY2YP1tsdDFQhQ?view)
 
