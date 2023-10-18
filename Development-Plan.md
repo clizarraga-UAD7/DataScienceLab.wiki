@@ -5,6 +5,13 @@
 
 (Image credit: [Charles Deluvio](https://unsplash.com/photos/pjAH2Ax4uWk), Unsplash)
 
+
+***
+
+[**UA Data Lab Meeting Logs](https://docs.google.com/document/d/1K4Cin1r3GSgdBzpdlOQhEqalHEeB8bO_znMefObIdt8/edit)
+
+***
+
 ### Summary
 
 The DSI is launching the Data Science Lab (DSLab) in 3 months, to offer consulting services to the UA research community in Deep Learning applications.  
