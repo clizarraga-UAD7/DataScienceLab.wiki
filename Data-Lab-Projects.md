@@ -6,6 +6,10 @@
 
 ***
 
+[**UA Data Lab Meetings Logs**](https://docs.google.com/document/d/1K4Cin1r3GSgdBzpdlOQhEqalHEeB8bO_znMefObIdt8/edit)
+
+***
+
 ### List of projects:
 
 * [Project: Video Segmentation/Analysis](https://hackmd.io/jKWrltv9QHim1GQlusjaPw). Material Sciences, Oct. 2023.
