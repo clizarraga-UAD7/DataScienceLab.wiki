@@ -10,8 +10,8 @@
 ### List of projects:
 
 * [Video Segmentation/Analysis](https://hackmd.io/jKWrltv9QHim1GQlusjaPw). Material Sciences, Oct. 2023.
-* [Human Language Technology - NLP](https://hackmd.io/@X5Wo2AMMQeyHD7ilxqU0zw/SyxWz36Ga). Computational Linguistics, Nov. 2023.
-* [AI Tools Model Cards for Health Sciences](https://hackmd.io/-_j8PSVqTmyTv5WIquOzAA). PHX College of Medicine, Nov. 2023.
+* [Human Language Technology - NLP](https://hackmd.io/7stc2_tnQ8aesBLMWm77Sw?view). Computational Linguistics, Nov. 2023.
+* [AI Tools Model Cards for Health Sciences](https://hackmd.io/-_j8PSVqTmyTv5WIquOzAA?view). PHX College of Medicine, Nov. 2023.
 
 *** 
 
