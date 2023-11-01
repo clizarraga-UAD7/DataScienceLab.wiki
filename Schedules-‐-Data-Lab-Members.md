@@ -18,8 +18,8 @@
 
 **Associate members**
 
-| Name |
-|:-- |
+| Name | UA Department |
+|:-- | :-- |
 | Shravan Aras | CB2 |
 | Andrew Bennett  | HAS|
 | Ash Black | ICDI |
