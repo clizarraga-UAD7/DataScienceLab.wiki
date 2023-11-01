@@ -29,7 +29,7 @@
 | Hagan Franks | DSI |
 | Iqbal Hussein | RII |
 | Nirav Merchant |DSI | 
-| Enrique Noriega | IS |
+| Enrique Noriega | CS |
 | Ajay Perumbeti | PHX COM |
 | Edwin Skidmore | DSI/CyVerse |
 | Tyson Swetnam | ICDI |
@@ -42,9 +42,7 @@
 | AG | Atharva Goel (*) |
 | BH | Brenda Huppenthal|
 | EF | Eric Fingalson|
-| LE | Linda Engelman (*)|
 | MK | Megh Krishnaswamy|
-| MW | Mario Weiler (*)|
 | PL | Patrick Lohr|
 
 (*) HS/undergrad students
