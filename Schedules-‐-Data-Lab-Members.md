@@ -4,18 +4,6 @@
 
 ***
 
-| Time | Mon | Tue | Wed | Thur | Fri |
-| :--: | :-- | :-- | :-- | :--  | :-- |
-| 8 AM | -  | AP | AP | AP | AP, BH* |
-| 9 AM | MK, MW | AP, MK, MW| AP, MK, MW | AP | AP, BH* |
-| 10 AM | MK, MW| AP, MK, MW | AP, BH, MK, MW | AP, MK | AP, BH* |
-| 11 AM | MK, MW | MK, MW | **AP, BH, MK, MW**  |  MK | BH*, LE |
-| 12 PM | BH, LE, MK | MK, MW | BH, LE, MK, MW  | MK | BH*, LE, MK* |
-| 1 PM | BH, LE, MK  | MK | BH, LE, MK, MW | MK | AP, BH*, LE, MK* |
-| 2 PM | BH, LE, MK  | LE |  BH | -  | AP, BH*, LE, MK*  |
-| 3 PM | BH | LE | BH |  - | BH* |
-| 4 PM | BH | LE | BH | - | BH* |
-| 5 PM |  - | - | - | - | - |
 
 ### Lab Members
 
@@ -60,9 +48,24 @@
 | PL | Patrick Lohr|
 
 (*) HS/undergrad students
+
+
+| Time | Mon | Tue | Wed | Thur | Fri |
+| :--: | :-- | :-- | :-- | :--  | :-- |
+| 8 AM | -  | AP | AP | AP | AP, BH* |
+| 9 AM | MK, MW | AP, MK, MW| AP, MK, MW | AP | AP, BH* |
+| 10 AM | MK, MW| AP, MK, MW | AP, BH, MK, MW | AP, MK | AP, BH* |
+| 11 AM | MK, MW | MK, MW | **AP, BH, MK, MW**  |  MK | BH*, LE |
+| 12 PM | BH, LE, MK | MK, MW | BH, LE, MK, MW  | MK | BH*, LE, MK* |
+| 1 PM | BH, LE, MK  | MK | BH, LE, MK, MW | MK | AP, BH*, LE, MK* |
+| 2 PM | BH, LE, MK  | LE |  BH | -  | AP, BH*, LE, MK*  |
+| 3 PM | BH | LE | BH |  - | BH* |
+| 4 PM | BH | LE | BH | - | BH* |
+| 5 PM |  - | - | - | - | - |
+
 ***
 
-Created: 08/28/2023;  Updated: 09/27/2023
+Created: 08/28/2023;  Updated: 11/01/2023
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
