@@ -41,6 +41,7 @@
 | Iqbal Hussein |
 | Nirav Merchant |
 | Enrique Noriega |
+| Edwin Skidmore |
 | Tyson Swetnam |
 
 **Students**
