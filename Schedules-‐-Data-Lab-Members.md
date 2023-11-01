@@ -32,17 +32,19 @@
 
 | Name |
 |:-- |
-| Shravan Aras |
-| Andrew Bennett  |
-| Lei Cao |
-| Greg Chism|
-| Angela Cruze | 
-| Hagan Franks |
-| Iqbal Hussein |
-| Nirav Merchant |
-| Enrique Noriega |
-| Edwin Skidmore |
-| Tyson Swetnam |
+| Shravan Aras | CB2 |
+| Andrew Bennett  | HAS|
+| Ash Black | ICDI |
+| Lei Cao | CS |
+| Greg Chism| IS |
+| Angela Cruze | ICDI |
+| Hagan Franks | DSI |
+| Iqbal Hussein | RII |
+| Nirav Merchant |DSI | 
+| Enrique Noriega | IS |
+| Ajay Perumbeti | PHX COM |
+| Edwin Skidmore | DSI/CyVerse |
+| Tyson Swetnam | ICDI |
 
 **Students**
 
