@@ -9,9 +9,11 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Slack_icon_2019.svg/240px-Slack_icon_2019.svg.png" width=50> [**Slack**](https://uadatalab.slack.com/home).
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/YouTube_Logo_2017.svg/320px-YouTube_Logo_2017.svg.png" height=50> [**YouTube**](http://www.youtube.com/@UArizonaDataLab)
+
 ***
 
-Updated: 09/13/2023
+Updated: 11/30/2023
 
 Carlos Lizárraga <br>
 
