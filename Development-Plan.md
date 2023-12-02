@@ -10,6 +10,8 @@
 
 [**UA Data Lab Meeting Logs**](https://docs.google.com/document/d/1K4Cin1r3GSgdBzpdlOQhEqalHEeB8bO_znMefObIdt8/edit)
 
+[**UA Data Lab Consultations Logs**](https://docs.google.com/spreadsheets/d/1molb3Jyha6qIwF47PlhOWdn8MBqcwMD_EoCrpzdJkFA/edit?usp=sharing)
+
 ***
 
 ### Summary
