@@ -12,6 +12,7 @@
 
 [**UA Data Lab Consultations Logs**](https://docs.google.com/spreadsheets/d/1molb3Jyha6qIwF47PlhOWdn8MBqcwMD_EoCrpzdJkFA/edit?usp=sharing)
 
+[** UA Data Lab Numeralia**](https://hackmd.io/jdAs7C-QQbGaRsb7r0sUGA?both)
 ***
 
 ### Summary
