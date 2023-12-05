@@ -13,6 +13,9 @@
 [**UA Data Lab Consultations Logs**](https://docs.google.com/spreadsheets/d/1molb3Jyha6qIwF47PlhOWdn8MBqcwMD_EoCrpzdJkFA/edit?usp=sharing)
 
 [**UA Data Lab Numeralia**](https://hackmd.io/jdAs7C-QQbGaRsb7r0sUGA?both)
+
+[Data Lab Calendar](https://calendar.google.com/calendar/embed?src=ua.datalab%40gmail.com&ctz=America%2FPhoenix)
+
 ***
 
 ### Summary
