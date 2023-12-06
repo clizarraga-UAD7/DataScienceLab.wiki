@@ -1,4 +1,4 @@
-
+````
 ## Data Science Lab Planning
 
 <img src="https://images.unsplash.com/photo-1511376777868-611b54f68947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" width=640>
@@ -16,7 +16,8 @@
 
 [Data Lab Calendar](https://calendar.google.com/calendar/embed?src=ua.datalab%40gmail.com&ctz=America%2FPhoenix)
 
-<iframe src="https://calendar.google.com/calendar/embed?src=ua.datalab%40gmail.com&ctz=America%2FPhoenix" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+<iframe src="https://calendar.google.com/calendar/embed?src=ua.datalab%40gmail.com&ctz=America%2FPhoenix" style="border: 0" width="800" height="600" frameborder="0" scrolling="no">
+</iframe>
 
 ***
 
