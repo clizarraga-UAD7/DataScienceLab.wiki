@@ -10,6 +10,7 @@
 * [Data Science Workshops Wiki](https://github.com/ua-datalab/Workshops/wiki)
 * [Deep Learning Workshops Wiki](https://github.com/ua-datalab/DLWorkshops/wiki)
 * [Workshops Plan for Fall 2023](https://hackmd.io/TewpmA75RY2YP1tsdDFQhQ?view)
+* [Workshops Plan for Spring 2024](https://hackmd.io/@X5Wo2AMMQeyHD7ilxqU0zw/ByoDp0V8a?view)
 
 
 ***
