@@ -43,6 +43,7 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 
 ## Other
 
+* [Glossary LLM terms and concepts](https://aman.ai/primers/ai/LLM/)
 * [Machine Learning Mastery (blog w/code)](https://machinelearningmastery.com/blog/)
 * [Facebook page: Data Science](https://www.facebook.com/profile.php?id=100084172909087)
 * [Facebook group: Deep Learning](https://www.facebook.com/groups/DeepLearnng)
