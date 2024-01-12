@@ -12,7 +12,10 @@
 * [Data Science Tapas](https://github.com/ua-datalab/DataScienceTapas/wiki)
 * [Classical Machine Learning](https://github.com/ua-datalab/MLWorkshops/wiki)
 * [Deep Learning Workshops Wiki](https://github.com/ua-datalab/DLWorkshops/wiki)
+* [Previous Workshop materials](https://workshops-uad7.github.io/)
+* [Generaal Data Science Learning Materials](https://github.com/ua-data7/LearningResources/wiki)
 
+***
 
 * [Workshops Plan for Fall 2023](https://hackmd.io/TewpmA75RY2YP1tsdDFQhQ?view)
 * [Workshops Plan for Spring 2024](https://hackmd.io/@X5Wo2AMMQeyHD7ilxqU0zw/ByoDp0V8a?view)
