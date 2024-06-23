@@ -59,8 +59,12 @@ Here we gather a list of digital resources to try to keep track of Deep Learning
 * [7 Projects Built with Generative AI](https://www.kdnuggets.com/2023/08/7-projects-built-generative-ai.html)
 * [A Beginner’s Guide to LLM Fine-Tuning](https://towardsdatascience.com/a-beginners-guide-to-llm-fine-tuning-4bae7d4da672)
 * [How to QA your PDF file and Evaluate Model Performance using Langchain and OpenAI](https://medium.com/@Stan_DS/how-to-qa-your-pdf-file-and-evaluate-llm-performance-using-langchain-and-openai-b89fdf111cc8). 
+* [LibreChat](https://www.librechat.ai/docs). LibreChat is a free, open source AI chat platform. This Web UI offers vast customization, supporting numerous AI providers, services, and integrations.
+* [Ollama](https://ollama.com/). Running LLM models locally. 
+* [Ollama Models](https://ollama.com/library).
+* [Ready AI](https://www.readyai.org/)
 * [Run Llama 2 on your own Mac using LLM and Homebrew](https://simonwillison.net/2023/Aug/1/llama-2-mac/)
-
+* [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
 ## HPC Resources
 
@@ -69,6 +73,7 @@ Here we gather a list of digital resources to try to keep track of Deep Learning
 
 ## More Learning Resources 
 
+* [ACCESS Knowledge Resources](https://support.access-ci.org/knowledge-base/resources)
 * [UArizona DataLab Data Science Trainings](https://ua-datalab.github.io/)
 * [General Data Science Learning Wiki](https://github.com/ua-data7/LearningResources/wiki) 
 
