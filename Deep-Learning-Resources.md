@@ -6,6 +6,12 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 
 * [Deep Learning Wiki](https://github.com/clizarraga-UAD7/DeepLearning/wiki)
 
+## Publications 
+
+* [Hugging Face ArViv.org Daily Papers](https://huggingface.co/papers)
+* [LLMs Research](https://www.llmsresearch.com/). Daily newsletter analyzing LLMs research papers as they published.
+ 
+
 ## Newsletters
 
 * [Data Science Weekly](https://datascienceweekly.substack.com/)
@@ -70,7 +76,7 @@ Here we gather a list of digital resources to try to keep track of Depp Learning
 
 Created: 08/06/2023
 
-Updated: 09/03/2023
+Updated: 06/22/2024
 
 Carlos Lizárraga
 
