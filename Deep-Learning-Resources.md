@@ -1,6 +1,6 @@
 <p><img src="https://i0.wp.com/99science.org/wp-content/uploads/2023/05/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg1NDU5OTgtaW1hZ2Uta3d2eHB3ZHYuanBn.jpg?fit=1024%2C751&ssl=1" width=640>
 
-Here we gather a list of digital resources to try to keep track of Depp Learning (DL) advances.
+Here we gather a list of digital resources to try to keep track of Deep Learning (DL) advances.
 
 ## DL Training Resources
 
