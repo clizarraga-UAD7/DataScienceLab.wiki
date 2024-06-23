@@ -62,9 +62,9 @@ Here we gather a list of digital resources to try to keep track of Deep Learning
 * [LibreChat](https://www.librechat.ai/docs). LibreChat is a free, open source AI chat platform. This Web UI offers vast customization, supporting numerous AI providers, services, and integrations.
 * [Ollama](https://ollama.com/). Running LLM models locally. 
 * [Ollama Models](https://ollama.com/library).
-* [Ready AI](https://www.readyai.org/)
+* [Ready AI](https://www.readyai.org/). Empowering all students to improve our world with AI.
 * [Run Llama 2 on your own Mac using LLM and Homebrew](https://simonwillison.net/2023/Aug/1/llama-2-mac/)
-* [Teachable Machine](https://teachablemachine.withgoogle.com/)
+* [Teachable Machine](https://teachablemachine.withgoogle.com/). A fast, easy way to create machine learning models for your sites, apps, and more – no expertise or coding required.
 
 ## HPC Resources
 
