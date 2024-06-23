@@ -69,7 +69,7 @@ Here we gather a list of digital resources to try to keep track of Deep Learning
 
 ## More Learning Resources 
 
-* [UA Data Science Trainings](https://workshops-uad7.github.io/)
+* [UArizona DataLab Data Science Trainings](https://ua-datalab.github.io/)
 * [General Data Science Learning Wiki](https://github.com/ua-data7/LearningResources/wiki) 
 
 ***
