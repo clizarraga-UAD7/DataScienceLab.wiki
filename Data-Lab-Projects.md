@@ -24,6 +24,7 @@
 * [Apple AI Models](https://huggingface.co/apple)
 * [BioImage Image Zoo](https://bioimage.io/#/)
 * [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
+* [Get started with the Gemini API](https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=python)
 * [Getting Started with Ollama](https://debuggercafe.com/getting-started-with-ollama/)
 * [Google AI](https://ai.google/)
 * [Google NotebookLM](https://notebooklm.google/)
@@ -33,6 +34,7 @@
 * [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
 * [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
 * [NVIDIA Jetson AI Lab Tutorials](https://www.jetson-ai-lab.com/tutorial-intro.html)
+* [OpenDevin](https://opendevin.github.io/OpenDevin/). Code Less, Make More.
 * [Phi 1.5 – Introduction and Analysis](https://debuggercafe.com/phi-1-5-introduction-and-analysis/)
 * [Phi 1.5 - Instruction Following Notebook Interface using Phi 1.5](https://debuggercafe.com/instruction-following-notebook-interface-using-phi-1-5/)
 * [Practical Machine Learning with PyTorch](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch)
