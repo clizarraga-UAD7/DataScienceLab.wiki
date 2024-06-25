@@ -1,6 +1,4 @@
 ## A space for short term Data Lab project development
-**(No longer mantained, please visit: [https://github.com/ua-datalab/Projects/wiki](https://github.com/ua-datalab/Projects/wiki))**
-
 
 <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" width=840>
 
@@ -62,8 +60,8 @@
 
 *** 
 
-Updated: 10/30/2023
+Updated: 6/24/2024
 
-University of Arizona [DataLab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2023.
+University of Arizona [DataLab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2024.
 
 [<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
