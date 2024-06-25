@@ -15,7 +15,7 @@
 
 * [Awesome Scientific Language Models](https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models)
 * [Hugging Face Daily Papers](https://huggingface.co/papers)
-* [LLMs Reasearch](https://www.llmsresearch.com/)
+* [LLMs Research](https://www.llmsresearch.com/)
 * [Megh's List](https://docs.google.com/spreadsheets/d/1cq9_SipCVP6hIJWxPT3Hgf_hnUGpQ7iWtLCBcbVFeW4/edit?gid=0#gid=0)
 
 **Some Examples/Use Cases of Interest**
