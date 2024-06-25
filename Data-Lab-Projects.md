@@ -20,7 +20,8 @@
 
 **Examples/Use Cases**
 
-
+* [6 Real-World Uses of Microsoft’s Newest Phi-3 Vision-Language Model](https://towardsdatascience.com/6-real-world-uses-of-microsofts-newest-phi-3-vision-language-model-8ebbfa317fe8)
+* [AI Literacy in the Age of chatGPT ](https://libguides.library.arizona.edu/ai-literacy-instructors/intro)
 * [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
 * [LibreChat](https://www.librechat.ai/)
 * [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
@@ -29,14 +30,17 @@
 * [Ready AI](https://www.readyai.org/)
 * [Sentinel Hub: Industries and Showcases](https://www.sentinel-hub.com/explore/industries-and-showcases/)
 * [Sentinel Hub: Agricultural Monitoring](https://www.sentinel-hub.com/explore/industries-and-showcases/agriculture/)
+* [Stanford AI Literacy Resources](https://craft.stanford.edu/resources/)
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
 **Papers**
 
 
+* [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
 * [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
 * [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2)
 * [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
+
 
 ***
 
