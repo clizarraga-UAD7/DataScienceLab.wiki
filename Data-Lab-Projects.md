@@ -32,6 +32,7 @@
 * [ImageSTEAM: Teacher Professional Development for Integrating Visual Computing into Middle School Lessons](https://drive.google.com/file/d/1Xsrwhxw7N7jYBtHVVrxrlpTwXJltdL7h/view)
 * [Instructors as Innovators: a Future-focused Approach to New AI Learning Opportunities, With Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4802463). Mollick, Ethan R. and Mollick, Lilach. 
 * [LibreChat](https://www.librechat.ai/)
+* [LLMs from scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main). Implementing a ChatGPT-like LLM in PyTorch from scratch, step by step. Sebastian Raschka. 
 * [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
 * [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
 * [NVIDIA Jetson AI Lab Tutorials](https://www.jetson-ai-lab.com/tutorial-intro.html)
