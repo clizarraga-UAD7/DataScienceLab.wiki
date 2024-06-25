@@ -16,29 +16,41 @@
 **Sources**
 
 * [Awesome Scientific Language Models](https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models)
+* [Hugging Face Daily Papers](https://huggingface.co/papers)
 * [LLMs Reasearch](https://www.llmsresearch.com/)
 
-**Examples/Use Cases**
+**Some Examples/Use Cases of Interest**
 
 * [6 Real-World Uses of Microsoft’s Newest Phi-3 Vision-Language Model](https://towardsdatascience.com/6-real-world-uses-of-microsofts-newest-phi-3-vision-language-model-8ebbfa317fe8)
 * [AI Literacy in the Age of chatGPT ](https://libguides.library.arizona.edu/ai-literacy-instructors/intro)
+* [Apple AI Models](https://huggingface.co/apple)
 * [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
+* [Getting Started with Ollama](https://debuggercafe.com/getting-started-with-ollama/)
+* [Google AI](https://ai.google/)
 * [LibreChat](https://www.librechat.ai/)
 * [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
 * [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
+* [Phi 1.5 – Introduction and Analysis](https://debuggercafe.com/phi-1-5-introduction-and-analysis/)
+* [Phi 1.5 - Instruction Following Notebook Interface using Phi 1.5](https://debuggercafe.com/instruction-following-notebook-interface-using-phi-1-5/)
 * [Practical Machine Learning with PyTorch](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch)
 * [Ready AI](https://www.readyai.org/)
+* [Replicate / Explore LLMs](https://replicate.com/explore)
 * [Sentinel Hub: Industries and Showcases](https://www.sentinel-hub.com/explore/industries-and-showcases/)
 * [Sentinel Hub: Agricultural Monitoring](https://www.sentinel-hub.com/explore/industries-and-showcases/agriculture/)
 * [Stanford AI Literacy Resources](https://craft.stanford.edu/resources/)
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
-**Papers**
+**Some Papers of Interest**
 
 
 * [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
+* [BSRBF-KAN: A combination of B-splines and Radial Basic Functions in Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.11173)
+* [Convolutional Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.13155)
+* [GraphKAN](https://arxiv.org/abs/2406.13597). 
 * [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
+* [Neural algorithmic reasoning](https://thegradient.pub/neural-algorithmic-reasoning/)
 * [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2)
+* [Transformers meet Neural Algorithmic Reasoners](https://arxiv.org/abs/2406.09308)
 * [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
 
 
