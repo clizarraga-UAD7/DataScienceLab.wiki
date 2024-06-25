@@ -25,6 +25,7 @@
 * [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
 * [Getting Started with Ollama](https://debuggercafe.com/getting-started-with-ollama/)
 * [Google AI](https://ai.google/)
+* [Google NotebookLM](https://notebooklm.google/)
 * [LibreChat](https://www.librechat.ai/)
 * [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
 * [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
@@ -37,9 +38,9 @@
 * [Sentinel Hub: Agricultural Monitoring](https://www.sentinel-hub.com/explore/industries-and-showcases/agriculture/)
 * [Stanford AI Literacy Resources](https://craft.stanford.edu/resources/)
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
+* [Semantris game](https://research.google.com/semantris/)
 
 **Some Papers of Interest**
-
 
 * [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
 * [BSRBF-KAN: A combination of B-splines and Radial Basic Functions in Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.11173)
@@ -47,10 +48,19 @@
 * [GraphKAN](https://arxiv.org/abs/2406.13597). 
 * [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
 * [Neural algorithmic reasoning](https://thegradient.pub/neural-algorithmic-reasoning/)
-* [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2)
+* [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608)
+* [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
+* [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
 * [Transformers meet Neural Algorithmic Reasoners](https://arxiv.org/abs/2406.09308)
 * [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
 
+
+***
+
+**Other projects**
+
+* [Federated Learning](https://github.com/ua-datalab/FederatedLearning/wiki)
+* [SRE](https://cloud.google.com/blog/products/devops-sre/systems-engineering-learning-resources-to-become-an-sre)
 
 ***
 
