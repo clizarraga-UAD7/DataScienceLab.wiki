@@ -11,6 +11,35 @@
 
 ### List of projects:
 
+#### Ideas
+
+**Sources**
+
+* [Awesome Scientific Language Models](https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models)
+* [LLMs Reasearch](https://www.llmsresearch.com/)
+
+**Examples/Use Cases**
+
+
+* [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
+* [LibreChat](https://www.librechat.ai/)
+* [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
+* [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
+* [Practical Machine Learning with PyTorch](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch)
+* [Ready AI](https://www.readyai.org/)
+* [Sentinel Hub: Industries and Showcases](https://www.sentinel-hub.com/explore/industries-and-showcases/)
+* [Sentinel Hub: Agricultural Monitoring](https://www.sentinel-hub.com/explore/industries-and-showcases/agriculture/)
+* [Teachable Machine](https://teachablemachine.withgoogle.com/)
+
+**Papers**
+
+
+* [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
+* [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2)
+* [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
+
+***
+
 * [Video Segmentation/Analysis](https://hackmd.io/jKWrltv9QHim1GQlusjaPw). Material Sciences, Oct. 2023.
 * [Human Language Technology - NLP](https://hackmd.io/7stc2_tnQ8aesBLMWm77Sw?view). Computational Linguistics, Nov. 2023.
 * [AI Tools Model Cards for Health Sciences](https://hackmd.io/-_j8PSVqTmyTv5WIquOzAA?view). PHX College of Medicine, Nov. 2023.
