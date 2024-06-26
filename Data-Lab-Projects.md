@@ -45,7 +45,6 @@
 * [NVIDIA Jetson AI Lab Tutorials](https://www.jetson-ai-lab.com/tutorial-intro.html)
 * [Phi 1.5 – Introduction and Analysis](https://debuggercafe.com/phi-1-5-introduction-and-analysis/)
 * [Phi 1.5 - Instruction Following Notebook Interface using Phi 1.5](https://debuggercafe.com/instruction-following-notebook-interface-using-phi-1-5/)
-* [Practical Machine Learning with PyTorch](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch)
 * [Ready AI](https://www.readyai.org/)
 * [Replicate / Explore LLMs](https://replicate.com/explore)
 * [Sentinel Hub: Industries and Showcases](https://www.sentinel-hub.com/explore/industries-and-showcases/)
@@ -61,6 +60,7 @@
 * [Convolutional Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.13155)
 * [GraphKAN](https://arxiv.org/abs/2406.13597). 
 * [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
+* [Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools](https://www.nature.com/articles/s41592-024-02319-1)
 * [Neural algorithmic reasoning](https://thegradient.pub/neural-algorithmic-reasoning/)
 * [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608)
 * [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
@@ -75,6 +75,11 @@
 * [Mistral](https://huggingface.co/mistralai)
 * [Numind](https://huggingface.co/numind)
 * [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
+
+**Github Projects**
+
+* [Lightning Pose](https://github.com/danbider/lightning-pose/)
+* [Practical Machine Learning with PyTorch](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch)
 
 **dev-tools**
 
