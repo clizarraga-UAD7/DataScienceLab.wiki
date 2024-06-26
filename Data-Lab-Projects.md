@@ -35,6 +35,7 @@
 * [Get started with the Gemini API](https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=python)
 * [Getting Started with Ollama](https://debuggercafe.com/getting-started-with-ollama/)
 * [Google AI](https://ai.google/)
+* [GPT-2 from scratch in MLX](https://github.com/pranavjad/mlx-gpt2?utm_source=tldrnewsletter)
 * [ImageSTEAM Science](https://www.imagesteam.org/science)
 * [ImageSTEAM: Teacher Professional Development for Integrating Visual Computing into Middle School Lessons](https://drive.google.com/file/d/1Xsrwhxw7N7jYBtHVVrxrlpTwXJltdL7h/view)
 * [Instructors as Innovators: a Future-focused Approach to New AI Learning Opportunities, With Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4802463). Mollick, Ethan R. and Mollick, Lilach. 
