@@ -29,7 +29,6 @@
 
 * [6 Real-World Uses of Microsoft’s Newest Phi-3 Vision-Language Model](https://towardsdatascience.com/6-real-world-uses-of-microsofts-newest-phi-3-vision-language-model-8ebbfa317fe8)
 * [AI Literacy in the Age of chatGPT ](https://libguides.library.arizona.edu/ai-literacy-instructors/intro)
-* [Apple AI Models](https://huggingface.co/apple)
 * [BioImage Image Zoo](https://bioimage.io/#/)
 * [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
 * [Get started with the Gemini API](https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=python)
@@ -67,10 +66,14 @@
 * [Neural algorithmic reasoning](https://thegradient.pub/neural-algorithmic-reasoning/)
 * [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608)
 * [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
-* [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
 * [Transformers meet Neural Algorithmic Reasoners](https://arxiv.org/abs/2406.09308)
 * [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
 
+**Hugging Face Models**
+
+* [Apple AI Models](https://huggingface.co/apple)
+* [Numind](https://huggingface.co/numind)
+* [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
 
 ***
 
