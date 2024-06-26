@@ -13,10 +13,17 @@
 
 **Sources**
 
+
 * [Awesome Scientific Language Models](https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models)
+* [Deep Learning AI The Batch](https://www.deeplearning.ai/the-batch/)
 * [Hugging Face Daily Papers](https://huggingface.co/papers)
+* [Import AI](https://importai.substack.com/)
 * [LLMs Research](https://www.llmsresearch.com/)
 * [Megh's List](https://docs.google.com/spreadsheets/d/1cq9_SipCVP6hIJWxPT3Hgf_hnUGpQ7iWtLCBcbVFeW4/edit?gid=0#gid=0)
+* [Papers with Code Newsletter](https://paperswithcode.com/newsletter/)
+* [The AI Edge Newsletter](https://newsletter.theaiedge.io/)
+* [The Gradient](https://thegradient.pub/)
+* [True Positive Weekly](https://aiweekly.substack.com/)
 
 **Some Examples/Use Cases of Interest**
 
@@ -50,11 +57,6 @@
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
 * [Semantris game](https://research.google.com/semantris/)
 
-**Hugging Face Models**
-
-* [Numind](https://huggingface.co/numind)
-* [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
- 
 **Some Papers of Interest**
 
 * [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
@@ -65,6 +67,7 @@
 * [Neural algorithmic reasoning](https://thegradient.pub/neural-algorithmic-reasoning/)
 * [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608)
 * [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
+* [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
 * [Transformers meet Neural Algorithmic Reasoners](https://arxiv.org/abs/2406.09308)
 * [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
 
