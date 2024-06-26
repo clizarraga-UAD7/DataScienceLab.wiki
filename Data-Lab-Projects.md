@@ -30,6 +30,7 @@
 * [6 Real-World Uses of Microsoft’s Newest Phi-3 Vision-Language Model](https://towardsdatascience.com/6-real-world-uses-of-microsofts-newest-phi-3-vision-language-model-8ebbfa317fe8)
 * [AI Literacy in the Age of chatGPT ](https://libguides.library.arizona.edu/ai-literacy-instructors/intro)
 * [BioImage Image Zoo](https://bioimage.io/#/)
+* [CLI LLM](https://llm.datasette.io/en/stable/)
 * [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
 * [Get started with the Gemini API](https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=python)
 * [Getting Started with Ollama](https://debuggercafe.com/getting-started-with-ollama/)
