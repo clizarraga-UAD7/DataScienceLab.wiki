@@ -50,6 +50,11 @@
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
 * [Semantris game](https://research.google.com/semantris/)
 
+**Hugging Face Models**
+
+* [Numind](https://huggingface.co/numind)
+* [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
+ 
 **Some Papers of Interest**
 
 * [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
@@ -60,7 +65,6 @@
 * [Neural algorithmic reasoning](https://thegradient.pub/neural-algorithmic-reasoning/)
 * [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608)
 * [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
-* [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
 * [Transformers meet Neural Algorithmic Reasoners](https://arxiv.org/abs/2406.09308)
 * [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
 
