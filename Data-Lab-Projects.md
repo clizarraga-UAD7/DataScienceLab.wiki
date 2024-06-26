@@ -40,9 +40,7 @@
 * [LibreChat](https://www.librechat.ai/)
 * [LLMs from scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main). Implementing a ChatGPT-like LLM in PyTorch from scratch, step by step. Sebastian Raschka. 
 * [MLFlow](https://mlflow.org/)
-* [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
-* [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
-* [NVIDIA Jetson AI Lab Tutorials](https://www.jetson-ai-lab.com/tutorial-intro.html)
+* [MLFlow LLMs](https://mlflow.org/docs/latest/llms/index.html)
 * [Phi 1.5 – Introduction and Analysis](https://debuggercafe.com/phi-1-5-introduction-and-analysis/)
 * [Phi 1.5 - Instruction Following Notebook Interface using Phi 1.5](https://debuggercafe.com/instruction-following-notebook-interface-using-phi-1-5/)
 * [Ready AI](https://www.readyai.org/)
@@ -86,6 +84,12 @@
 * [OpenDevin](https://opendevin.github.io/OpenDevin/). Code Less, Make More.
 * [Google NotebookLM](https://notebooklm.google/). AI research assistant.
 * [Thread Jupyter Notebook](https://github.com/squaredtechnologies/thread). An AI-powered Python notebook built in React.
+
+**NVIDIA Jetson**
+
+* [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
+* [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
+* [NVIDIA Jetson AI Lab Tutorials](https://www.jetson-ai-lab.com/tutorial-intro.html)
 
 ***
 
