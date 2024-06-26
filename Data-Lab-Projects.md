@@ -72,6 +72,9 @@
 **Hugging Face Models**
 
 * [Apple AI Models](https://huggingface.co/apple)
+* [Meta](https://huggingface.co/meta-llama)
+* [Microsoft](https://huggingface.co/microsoft)
+* [Mistral](https://huggingface.co/mistralai)
 * [Numind](https://huggingface.co/numind)
 * [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
 
