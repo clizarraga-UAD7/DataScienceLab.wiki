@@ -70,6 +70,7 @@
 **Hugging Face Models**
 
 * [Apple AI Models](https://huggingface.co/apple)
+* [Google](https://huggingface.co/google)
 * [Meta](https://huggingface.co/meta-llama)
 * [Microsoft](https://huggingface.co/microsoft)
 * [Mistral](https://huggingface.co/mistralai)
