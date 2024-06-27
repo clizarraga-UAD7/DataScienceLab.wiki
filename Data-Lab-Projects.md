@@ -52,6 +52,7 @@
 * [Sentinel Hub: Agricultural Monitoring](https://www.sentinel-hub.com/explore/industries-and-showcases/agriculture/)
 * [Stanford AI Literacy Resources](https://craft.stanford.edu/resources/)
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
+* [Understanding the LLM Development Cycle: Building, Training, and Finetuning](https://drive.google.com/file/d/1ajadf4UtsciUqmE9XWQ2mmyox-ps6XCc/view). Sebastian Raschka. 
 * [Semantris game](https://research.google.com/semantris/)
 
 **Some Papers of Interest**
