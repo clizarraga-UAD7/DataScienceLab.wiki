@@ -9,6 +9,8 @@
 
 ### List of projects:
 
+<img src="https://media.licdn.com/dms/image/D5622AQFzX7qIubnsGg/feedshare-shrink_2048_1536/0/1719394097903?e=1722470400&v=beta&t=hlCSSgi_opoTvlNQkzfSuAzmGFAVdIjoBAr3oX49Bks" width=480>
+
 #### Ideas
 
 **Sources**
