@@ -74,6 +74,7 @@
 
 **Hugging Face Models**
 
+* [Hugging Face Releases Open LLM Leaderboard 2](https://www.marktechpost.com/2024/06/27/hugging-face-releases-open-llm-leaderboard-2-a-major-upgrade-featuring-tougher-benchmarks-fairer-scoring-and-enhanced-community-collaboration-for-evaluating-language-models/)
 * [Apple AI Models](https://huggingface.co/apple)
 * [Google](https://huggingface.co/google)
 * [Meta](https://huggingface.co/meta-llama)
