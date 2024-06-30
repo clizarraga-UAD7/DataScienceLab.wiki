@@ -102,7 +102,7 @@
 * [NVIDIA Jetson Community Projects](https://developer.nvidia.com/embedded/community/jetson-projects)
 * [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
 * [NVIDIA Jetson AI Lab Tutorials](https://www.jetson-ai-lab.com/tutorial-intro.html)
-
+* [NVIDIA Jetson AI Lab - Tutorial - NanoOWL](https://www.jetson-ai-lab.com/vit/tutorial_nanoowl.html)
 ***
 
 **Other projects**
