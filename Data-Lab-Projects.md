@@ -34,6 +34,7 @@
 * [AI Literacy in the Age of chatGPT ](https://libguides.library.arizona.edu/ai-literacy-instructors/intro)
 * [BioImage Image Zoo](https://bioimage.io/#/)
 * [CLI LLM](https://llm.datasette.io/en/stable/)
+* [Elia](https://github.com/darrenburns/elia?tab=readme-ov-file). Keyboard-centric terminal user interface for interacting with large language models.
 * [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
 * [Get started with the Gemini API](https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=python)
 * [Getting Started with Ollama](https://debuggercafe.com/getting-started-with-ollama/)
