@@ -57,6 +57,7 @@
 * [Sentinel Hub: Agricultural Monitoring](https://www.sentinel-hub.com/explore/industries-and-showcases/agriculture/)
 * [Stanford AI Literacy Resources](https://craft.stanford.edu/resources/)
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
+* [The Awesome Teachable Machine Learning](https://github.com/SashiDo/awesome-teachable-machine). CloudStrap AD.
 * [The Responsible Foundation Model Development Cheatsheet: A Review of Tools & Resources](https://arxiv.org/abs/2406.16746)
 * [Understanding the LLM Development Cycle: Building, Training, and Finetuning](https://drive.google.com/file/d/1ajadf4UtsciUqmE9XWQ2mmyox-ps6XCc/view). Sebastian Raschka. 
 * [Semantris game](https://research.google.com/semantris/)
