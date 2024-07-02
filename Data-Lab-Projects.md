@@ -31,6 +31,7 @@
 
 * [6 Real-World Uses of Microsoft’s Newest Phi-3 Vision-Language Model](https://towardsdatascience.com/6-real-world-uses-of-microsofts-newest-phi-3-vision-language-model-8ebbfa317fe8)
 * [17 (Advanced) RAG Techniques to Turn Your LLM App Prototype into a Production-Ready Solution](https://towardsdatascience.com/17-advanced-rag-techniques-to-turn-your-rag-app-prototype-into-a-production-ready-solution-5a048e36cdc8)
+* [aman.ai tutorials](https://aman.ai/). Aman Chadha.
 * [Arizona Indigenous Tribal Water Rights](https://gchism.quarto.pub/arizona-indigenous-tribal-water-rights/). Greg Chism. 
 * [AI Literacy in the Age of chatGPT ](https://libguides.library.arizona.edu/ai-literacy-instructors/intro)
 * [BioImage Image Zoo](https://bioimage.io/#/)
