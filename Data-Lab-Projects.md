@@ -99,6 +99,10 @@
 
 **Complete ML Projects**
 
+* [New Open Source LLM Training Tool]()
+* [Faster and More Efficient LLM Training](https://www.turingpost.com/p/yafsdp/?utm_source=kdnuggets&utm_medium=cpm&utm_campaign=banner-yafsdp)
+
+* [LLM Portfolio Projects Ideas to Wow Employers](https://www.kdnuggets.com/llm-portfolio-projects-ideas-to-wow-employers)
 * [List of Kaggle Solutions and Ideas](https://farid.one/kaggle-solutions/). Farid One.
 * [Real World ML Projects](https://www.evidentlyai.com/ml-system-design). Evidently AI.
 
