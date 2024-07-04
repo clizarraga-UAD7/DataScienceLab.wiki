@@ -99,11 +99,9 @@
 
 **Complete ML Projects**
 
-* [New Open Source LLM Training Tool]()
-* [Faster and More Efficient LLM Training](https://www.turingpost.com/p/yafsdp/?utm_source=kdnuggets&utm_medium=cpm&utm_campaign=banner-yafsdp)
-
-* [LLM Portfolio Projects Ideas to Wow Employers](https://www.kdnuggets.com/llm-portfolio-projects-ideas-to-wow-employers)
+* [AI Grant Application Writer — AutoGen, PostgreSQL RAG, LangChain, FastAPI and Streamlit](https://medium.com/@ljamesdatascience/ai-grant-application-writer-autogen-postgresql-rag-langchain-fastapi-and-streamlit-93ba439dcb7d)
 * [List of Kaggle Solutions and Ideas](https://farid.one/kaggle-solutions/). Farid One.
+* [LLM Portfolio Projects Ideas to Wow Employers](https://www.kdnuggets.com/llm-portfolio-projects-ideas-to-wow-employers)
 * [Real World ML Projects](https://www.evidentlyai.com/ml-system-design). Evidently AI.
 
 ***
