@@ -111,11 +111,13 @@
 
 ***
 
-* [List of Kaggle Solutions and Ideas](https://farid.one/kaggle-solutions/). Farid
+**Complete ML Projects**
 
+* [List of Kaggle Solutions and Ideas](https://farid.one/kaggle-solutions/). Farid One.
+* [Real World ML Projects](https://www.evidentlyai.com/ml-system-design). Evidently AI.
 ***
 
-**Other projects**
+**Other**
 
 * _Birds of a Feather AI/ML Sessions_ Fall 2024 ... (in progress)
 * [Federated Learning](https://github.com/ua-datalab/FederatedLearning/wiki)
