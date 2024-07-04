@@ -95,12 +95,22 @@
 
 * [Lightning Pose](https://github.com/danbider/lightning-pose/)
 * [Practical Machine Learning with PyTorch](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch)
+* [Understanding Deep Learning book & notebooks](https://udlbook.github.io/udlbook/). Simon J.D. Prince.
+
+**Complete ML Projects**
+
+* [List of Kaggle Solutions and Ideas](https://farid.one/kaggle-solutions/). Farid One.
+* [Real World ML Projects](https://www.evidentlyai.com/ml-system-design). Evidently AI.
+
+***
 
 **dev-tools**
 
 * [OpenDevin](https://opendevin.github.io/OpenDevin/). Code Less, Make More.
 * [Google NotebookLM](https://notebooklm.google/). AI research assistant.
 * [Thread Jupyter Notebook](https://github.com/squaredtechnologies/thread). An AI-powered Python notebook built in React.
+
+***
 
 **NVIDIA Jetson**
 
@@ -109,12 +119,6 @@
 * [NVIDIA Jetson AI Lab Tutorials](https://www.jetson-ai-lab.com/tutorial-intro.html)
 * [NVIDIA Jetson AI Lab - Tutorial - NanoOWL](https://www.jetson-ai-lab.com/vit/tutorial_nanoowl.html)
 
-***
-
-**Complete ML Projects**
-
-* [List of Kaggle Solutions and Ideas](https://farid.one/kaggle-solutions/). Farid One.
-* [Real World ML Projects](https://www.evidentlyai.com/ml-system-design). Evidently AI.
 ***
 
 **Other**
