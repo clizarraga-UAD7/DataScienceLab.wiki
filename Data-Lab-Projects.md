@@ -108,6 +108,11 @@
 * [NVIDIA Jetson Resources](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/product-development/)
 * [NVIDIA Jetson AI Lab Tutorials](https://www.jetson-ai-lab.com/tutorial-intro.html)
 * [NVIDIA Jetson AI Lab - Tutorial - NanoOWL](https://www.jetson-ai-lab.com/vit/tutorial_nanoowl.html)
+
+***
+
+* [List of Kaggle Solutions and Ideas](https://farid.one/kaggle-solutions/). Farid
+
 ***
 
 **Other projects**
