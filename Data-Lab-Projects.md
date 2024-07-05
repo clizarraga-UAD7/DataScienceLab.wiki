@@ -53,6 +53,7 @@
 * [MLFlow LLMs](https://mlflow.org/docs/latest/llms/index.html)
 * [Phi 1.5 – Introduction and Analysis](https://debuggercafe.com/phi-1-5-introduction-and-analysis/)
 * [Phi 1.5 - Instruction Following Notebook Interface using Phi 1.5](https://debuggercafe.com/instruction-following-notebook-interface-using-phi-1-5/)
+* [Prompting Fundamentals and How to Apply them Effectively](https://eugeneyan.com/writing/prompting/)
 * [Ready AI](https://www.readyai.org/)
 * [Replicate / Explore LLMs](https://replicate.com/explore)
 * [Sentinel Hub: Industries and Showcases](https://www.sentinel-hub.com/explore/industries-and-showcases/)
