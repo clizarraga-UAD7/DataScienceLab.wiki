@@ -64,6 +64,7 @@
 * [The Responsible Foundation Model Development Cheatsheet: A Review of Tools & Resources](https://arxiv.org/abs/2406.16746)
 * [Understanding the LLM Development Cycle: Building, Training, and Finetuning](https://drive.google.com/file/d/1ajadf4UtsciUqmE9XWQ2mmyox-ps6XCc/view). Sebastian Raschka. 
 * [Semantris game](https://research.google.com/semantris/)
+* [What We’ve Learned From A Year of Building with LLMs](https://applied-llms.org)
 
 **Some Papers of Interest**
 
