@@ -49,6 +49,7 @@
 * [Instructors as Innovators: a Future-focused Approach to New AI Learning Opportunities, With Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4802463). Mollick, Ethan R. and Mollick, Lilach. 
 * [LibreChat](https://www.librechat.ai/)
 * [LLMs from scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main). Implementing a ChatGPT-like LLM in PyTorch from scratch, step by step. Sebastian Raschka. 
+* [Language Modeling Reading List](https://eugeneyan.com/writing/llm-reading-list/). Eugene Yan.
 * [MLFlow](https://mlflow.org/)
 * [MLFlow LLMs](https://mlflow.org/docs/latest/llms/index.html)
 * [Phi 1.5 – Introduction and Analysis](https://debuggercafe.com/phi-1-5-introduction-and-analysis/)
