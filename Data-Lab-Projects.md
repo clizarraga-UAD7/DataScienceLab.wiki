@@ -83,6 +83,7 @@
 
 **Hugging Face Models**
 
+* [Hugging Face Transformers](https://github.com/huggingface/transformers)
 * [Hugging Face Notebooks Examples](https://github.com/huggingface/notebooks/tree/main/examples)
 * [Hugging Face Releases Open LLM Leaderboard 2](https://www.marktechpost.com/2024/06/27/hugging-face-releases-open-llm-leaderboard-2-a-major-upgrade-featuring-tougher-benchmarks-fairer-scoring-and-enhanced-community-collaboration-for-evaluating-language-models/)
 * [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard)
@@ -141,11 +142,15 @@
 *** 
 
 ## TODO List
+
 Some resources to replicate sessions
 
-**GenAI for vision**
+* [HuggingFace Transformers](https://github.com/huggingface/transformers)
+* [HuggingFace Diffusers](https://github.com/huggingface/diffusers)
 
 **LLM**
+
+* [HF Notebooks](https://github.com/huggingface/notebooks/tree/main)
 
 **NeRF**
 * [NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis](https://www.matthewtancik.com/nerf):  
@@ -153,14 +158,19 @@ Some resources to replicate sessions
 * [Instant Neural Graphics Primitives](https://github.com/nvlabs/instant-ngp)
 * [Nerfstudio: A Modular Framework for Neural Radiance Field Development](https://github.com/nerfstudio-project/nerfstudio). ([Docs](https://docs.nerf.studio/))
 
-**Object Detection & Segmentation**
+**Object Detection & Segmentation** ([Semantic Segmentation](https://paperswithcode.com/task/semantic-segmentation) | [Image Classification](https://paperswithcode.com/task/image-classification) | [Object Detection](https://paperswithcode.com/task/object-detection))
 
+* [PyTorch Image Models](https://github.com/huggingface/pytorch-image-models)
+* [Next-ViT](https://github.com/bytedance/Next-ViT) ([Models](https://github.com/huggingface/pytorch-image-models?tab=readme-ov-file#models))
+* [MMSegmentation](https://github.com/open-mmlab/mmsegmentation/tree/main) ([Docs](https://mmsegmentation.readthedocs.io/en/main/) | [OpenMM Lab Family](https://github.com/open-mmlab/mmsegmentation/tree/main?tab=readme-ov-file#openmmlab-family)) 
+* [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg/blob/release/2.9.1/README_EN.md)
+* [Segment Anything](https://github.com/facebookresearch/segment-anything)
 
-**Vision Transformers**
+**Time Series**
 
-
-
-
+* [Darts](https://github.com/unit8co/darts)
+* [Neural Forecast](https://github.com/Nixtla/neuralforecast)
+* [PyTorch Geometric Temporal](https://github.com/benedekrozemberczki/pytorch_geometric_temporal)
 
 ***
 
