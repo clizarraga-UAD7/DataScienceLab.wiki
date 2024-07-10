@@ -140,6 +140,30 @@
 
 *** 
 
+## TODO List
+Some resources to replicate sessions
+
+**GenAI for vision**
+
+**LLM**
+
+**NeRF**
+* [NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis](https://www.matthewtancik.com/nerf):  
+([Code](https://github.com/google-research/google-research/tree/master/snerg) in [JAXNerf](https://github.com/google-research/google-research/tree/master/jaxnerf)).
+* [Instant Neural Graphics Primitives](https://github.com/nvlabs/instant-ngp)
+* [Nerfstudio: A Modular Framework for Neural Radiance Field Development](https://github.com/nerfstudio-project/nerfstudio). ([Docs](https://docs.nerf.studio/))
+
+**Object Detection & Segmentation**
+
+
+**Vision Transformers**
+
+
+
+
+
+***
+
 Updated: 6/24/2024
 
 University of Arizona [DataLab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2024.
