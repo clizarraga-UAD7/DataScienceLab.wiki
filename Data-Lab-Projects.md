@@ -140,19 +140,18 @@
 * [AI Tools Model Cards for Health Sciences](https://hackmd.io/-_j8PSVqTmyTv5WIquOzAA?view). PHX College of Medicine, Nov. 2023.
 
 *** 
+***
 
 ## TODO List
 
-Some resources to replicate sessions
+**Hugging Face**
 
 * [HuggingFace Transformers](https://github.com/huggingface/transformers)
 * [HuggingFace Diffusers](https://github.com/huggingface/diffusers)
-
-**LLM**
-
 * [HF Notebooks](https://github.com/huggingface/notebooks/tree/main)
 
 **NeRF**
+
 * [NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis](https://www.matthewtancik.com/nerf):  
 ([Code](https://github.com/google-research/google-research/tree/master/snerg) in [JAXNerf](https://github.com/google-research/google-research/tree/master/jaxnerf)).
 * [Instant Neural Graphics Primitives](https://github.com/nvlabs/instant-ngp)
@@ -164,7 +163,12 @@ Some resources to replicate sessions
 * [Next-ViT](https://github.com/bytedance/Next-ViT) ([Models](https://github.com/huggingface/pytorch-image-models?tab=readme-ov-file#models))
 * [MMSegmentation](https://github.com/open-mmlab/mmsegmentation/tree/main) ([Docs](https://mmsegmentation.readthedocs.io/en/main/) | [OpenMM Lab Family](https://github.com/open-mmlab/mmsegmentation/tree/main?tab=readme-ov-file#openmmlab-family)) 
 * [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg/blob/release/2.9.1/README_EN.md)
-* [Segment Anything](https://github.com/facebookresearch/segment-anything)
+* [Meta Segment Anything](https://github.com/facebookresearch/segment-anything)
+
+**Google MediaPipe**
+
+* [Google MediaPipe Studio](https://mediapipe-studio.webapps.google.com/home) (Object detection, image classification, image segmentation, interactive segmentation, gesture recognition, hand landmark detection, face detection, face landmark detection, pose landmark detection,... )
+* [MediaPipe 1.0](https://github.com/google-ai-edge/mediapipe?tab=readme-ov-file) ([Docs](https://ai.google.dev/edge/mediapipe/solutions/guide) | [Samples](https://github.com/google-ai-edge/mediapipe-samples/tree/main))
 
 **Time Series**
 
@@ -174,7 +178,7 @@ Some resources to replicate sessions
 
 ***
 
-Updated: 6/24/2024
+Updated: 7/10/2024
 
 University of Arizona [DataLab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2024.
 
