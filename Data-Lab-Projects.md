@@ -9,7 +9,6 @@
 
 ### List of projects:
 
-<img src="https://media.licdn.com/dms/image/D5622AQFzX7qIubnsGg/feedshare-shrink_2048_1536/0/1719394097903?e=1722470400&v=beta&t=hlCSSgi_opoTvlNQkzfSuAzmGFAVdIjoBAr3oX49Bks" width=480>
 
 #### Ideas
 
@@ -38,6 +37,7 @@
 * [CLI LLM](https://llm.datasette.io/en/stable/)
 * [Elia](https://github.com/darrenburns/elia?tab=readme-ov-file). Keyboard-centric terminal user interface for interacting with large language models.
 * [Exploring the Microsoft Phi3 Vision Language model as OCR for document data extraction](https://medium.com/@enrico.randellini/exploring-microsoft-phi3-vision-language-model-as-ocr-for-document-data-extraction-c269f7694d62)
+* [From Theory to Practice: Real-Time Facial Recognition with PyTorch Facenet](https://kean-chan.medium.com/real-time-facial-recognition-with-pytorch-facenet-ca3f6a510816)
 * [GenAI with Python: RAG with LLM (Complete Tutorial)](https://towardsdatascience.com/genai-with-python-rag-with-llm-complete-tutorial-c276dda6707b)
 * [Get started with the Gemini API](https://ai.google.dev/gemini-api/docs/get-started/tutorial?lang=python)
 * [Getting Started with Ollama](https://debuggercafe.com/getting-started-with-ollama/)
@@ -159,11 +159,12 @@
 
 **Object Detection & Segmentation** ([Semantic Segmentation](https://paperswithcode.com/task/semantic-segmentation) | [Image Classification](https://paperswithcode.com/task/image-classification) | [Object Detection](https://paperswithcode.com/task/object-detection))
 
-* [PyTorch Image Models](https://github.com/huggingface/pytorch-image-models)
+* [Hugging Face PyTorch Image Models](https://github.com/huggingface/pytorch-image-models)
 * [Next-ViT](https://github.com/bytedance/Next-ViT) ([Models](https://github.com/huggingface/pytorch-image-models?tab=readme-ov-file#models))
 * [MMSegmentation](https://github.com/open-mmlab/mmsegmentation/tree/main) ([Docs](https://mmsegmentation.readthedocs.io/en/main/) | [OpenMM Lab Family](https://github.com/open-mmlab/mmsegmentation/tree/main?tab=readme-ov-file#openmmlab-family)) 
 * [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg/blob/release/2.9.1/README_EN.md)
 * [Meta Segment Anything](https://github.com/facebookresearch/segment-anything)
+* [Facenet PyTorch](https://github.com/timesler/facenet-pytorch)
 
 **Google MediaPipe**
 
