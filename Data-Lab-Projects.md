@@ -165,6 +165,8 @@
 * [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg/blob/release/2.9.1/README_EN.md)
 * [Meta Segment Anything](https://github.com/facebookresearch/segment-anything)
 * [Facenet PyTorch](https://github.com/timesler/facenet-pytorch)
+* [**DeepLabCut**](https://www.mackenziemathislab.org/deeplabcut). Software package for animal pose estimation.
+* [**Neuromatch Deep Learning Course**](https://deeplearning.neuromatch.io/tutorials/intro.html)
 
 **Google MediaPipe**
 
