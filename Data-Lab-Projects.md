@@ -74,6 +74,7 @@
 * [Convolutional Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.13155)
 * [GraphKAN](https://arxiv.org/abs/2406.13597). 
 * [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
+* [Keypoint-MoSeq: parsing behavior by linking point tracking to pose dynamics](https://www.nature.com/articles/s41592-024-02318-2)
 * [Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools](https://www.nature.com/articles/s41592-024-02319-1)
 * [Neural algorithmic reasoning](https://thegradient.pub/neural-algorithmic-reasoning/)
 * [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608)
