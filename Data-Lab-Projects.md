@@ -182,6 +182,13 @@
 
 ***
 
+## Agile Planning
+
+* [Minimum Viable Product](https://www.productplan.com/glossary/minimum-viable-product/)
+* [Minimum Viable Product (MVP) - What is it & how to start](https://www.atlassian.com/agile/product-management/minimum-viable-product)
+
+***
+
 Updated: 7/10/2024
 
 University of Arizona [DataLab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2024.
