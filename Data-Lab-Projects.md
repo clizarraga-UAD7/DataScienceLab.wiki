@@ -69,6 +69,7 @@
 
 **Some Papers of Interest**
 
+* [AGILE Platform: A Deep Learning-Powered Approach to Accelerate LNP Development for mRNA Delivery](https://www.biorxiv.org/content/10.1101/2023.06.01.543345v1) ([Github](https://github.com/bowang-lab/AGILE))
 * [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
 * [BSRBF-KAN: A combination of B-splines and Radial Basic Functions in Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.11173)
 * [Convolutional Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.13155)
