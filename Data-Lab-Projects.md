@@ -50,6 +50,7 @@
 * [LibreChat](https://www.librechat.ai/)
 * [LLMs from scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main). Implementing a ChatGPT-like LLM in PyTorch from scratch, step by step. Sebastian Raschka. 
 * [Language Modeling Reading List](https://eugeneyan.com/writing/llm-reading-list/). Eugene Yan.
+* [Maidr](https://github.com/xability/maidr). `maidr`: Multimodal Access and Interactive Data Representation
 * [MLFlow](https://mlflow.org/)
 * [MLFlow LLMs](https://mlflow.org/docs/latest/llms/index.html)
 * [Phi 1.5 – Introduction and Analysis](https://debuggercafe.com/phi-1-5-introduction-and-analysis/)
