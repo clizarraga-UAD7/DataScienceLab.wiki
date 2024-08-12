@@ -52,6 +52,7 @@
 * [Language Modeling Reading List](https://eugeneyan.com/writing/llm-reading-list/). Eugene Yan.
 * [Maidr](https://github.com/xability/maidr). `maidr`: Multimodal Access and Interactive Data Representation
 * [MLFlow](https://mlflow.org/)
+* [MLFlow - Algorithm-Agnostic Model Building with Mlflow](https://towardsdatascience.com/algorithm-agnostic-model-building-with-mlflow-b106a5a29535)
 * [MLFlow LLMs](https://mlflow.org/docs/latest/llms/index.html)
 * [Phi 1.5 – Introduction and Analysis](https://debuggercafe.com/phi-1-5-introduction-and-analysis/)
 * [Phi 1.5 - Instruction Following Notebook Interface using Phi 1.5](https://debuggercafe.com/instruction-following-notebook-interface-using-phi-1-5/)
