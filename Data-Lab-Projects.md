@@ -84,6 +84,7 @@
 * [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
 * [Transformers meet Neural Algorithmic Reasoners](https://arxiv.org/abs/2406.09308)
 * [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
+* [TU Munich. Physics-based Simulation group](https://ge.in.tum.de/)
 
 **Microsoft AI lessons**
 
@@ -124,6 +125,7 @@
 **dev-tools**
 
 * [OpenDevin](https://opendevin.github.io/OpenDevin/). Code Less, Make More.
+* [Pandas-AI](https://github.com/Sinaptik-AI/pandas-ai)
 * [Google NotebookLM](https://notebooklm.google/). AI research assistant.
 * [Thread Jupyter Notebook](https://github.com/squaredtechnologies/thread). An AI-powered Python notebook built in React.
 
