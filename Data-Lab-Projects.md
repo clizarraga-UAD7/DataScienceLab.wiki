@@ -71,20 +71,30 @@
 
 **Some Papers of Interest**
 
-* [AGILE Platform: A Deep Learning-Powered Approach to Accelerate LNP Development for mRNA Delivery](https://www.biorxiv.org/content/10.1101/2023.06.01.543345v1) ([Github](https://github.com/bowang-lab/AGILE))
-* [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
 * [BSRBF-KAN: A combination of B-splines and Radial Basic Functions in Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.11173)
 * [Convolutional Kolmogorov-Arnold Networks](https://arxiv.org/abs/2406.13155)
 * [GraphKAN](https://arxiv.org/abs/2406.13597). 
-* [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
-* [Keypoint-MoSeq: parsing behavior by linking point tracking to pose dynamics](https://www.nature.com/articles/s41592-024-02318-2)
-* [Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools](https://www.nature.com/articles/s41592-024-02319-1)
 * [Neural algorithmic reasoning](https://thegradient.pub/neural-algorithmic-reasoning/)
 * [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608)
-* [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
 * [Transformers meet Neural Algorithmic Reasoners](https://arxiv.org/abs/2406.09308)
 * [A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery](https://arxiv.org/abs/2406.10833)
+
+
+**Biology**
+
+* [AGILE Platform: A Deep Learning-Powered Approach to Accelerate LNP Development for mRNA Delivery](https://www.biorxiv.org/content/10.1101/2023.06.01.543345v1) ([Github](https://github.com/bowang-lab/AGILE))
+* [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
+* [Keypoint-MoSeq: parsing behavior by linking point tracking to pose dynamics](https://www.nature.com/articles/s41592-024-02318-2)
+* [Language models for biological research: a primer](https://www.nature.com/articles/s41592-024-02354-y)
+* [Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools](https://www.nature.com/articles/s41592-024-02319-1)
+* [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
+
+**Physics**
+
+* [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
 * [TU Munich. Physics-based Simulation group](https://ge.in.tum.de/)
+* [The Unreasonable Effectiveness of Solving Inverse Problems with Neural Networks](https://arxiv.org/abs/2408.08119)
+
 
 **Microsoft AI lessons**
 
@@ -124,6 +134,7 @@
 
 **dev-tools**
 
+* [DVC Extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=Iterative.dvc)
 * [OpenDevin](https://opendevin.github.io/OpenDevin/). Code Less, Make More.
 * [Pandas-AI](https://github.com/Sinaptik-AI/pandas-ai)
 * [Google NotebookLM](https://notebooklm.google/). AI research assistant.
@@ -172,6 +183,7 @@
 
 **Object Detection & Segmentation** ([Semantic Segmentation](https://paperswithcode.com/task/semantic-segmentation) | [Image Classification](https://paperswithcode.com/task/image-classification) | [Object Detection](https://paperswithcode.com/task/object-detection))
 
+* [Detecto](https://github.com/alankbi/detecto)
 * [Hugging Face PyTorch Image Models](https://github.com/huggingface/pytorch-image-models)
 * [Next-ViT](https://github.com/bytedance/Next-ViT) ([Models](https://github.com/huggingface/pytorch-image-models?tab=readme-ov-file#models))
 * [MMSegmentation](https://github.com/open-mmlab/mmsegmentation/tree/main) ([Docs](https://mmsegmentation.readthedocs.io/en/main/) | [OpenMM Lab Family](https://github.com/open-mmlab/mmsegmentation/tree/main?tab=readme-ov-file#openmmlab-family)) 
