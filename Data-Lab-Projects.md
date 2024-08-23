@@ -219,7 +219,9 @@
 
 ***
 
-| LLM Researcher | Where | Topics | Link |
+**AI/ML/Deep Learning Researchers**
+
+| Researcher | Where | Topics | Link |
 | :--  | :-- | :-- | :--: |
 | Steven Bethard | College of Information | NLP | [Info](https://profiles.arizona.edu/person/bethard) |
 | Mihai Surdeanu | CS | NLP | [Info](https://profiles.arizona.edu/person/msurdeanu) |
@@ -236,8 +238,6 @@
 | Adarsh Pyarelal | College of Information | AI| [Info](https://infosci.arizona.edu/person/adarsh-pyarelal) |
 | Andrew Bennett | HAS | | [Info](https://has.arizona.edu/person/andrew-bennett) |
 | Eung-Joo Lee | ECE | Computer Vision | [Info](https://ece.engineering.arizona.edu/faculty-staff/faculty/eung-joo-lee) |
-
-
 
 ***
 
