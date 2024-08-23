@@ -219,6 +219,28 @@
 
 ***
 
+| LLM Researcher | Where | Topics | Link |
+| :--  | :-- | :-- | :--: |
+| Steven Bethard | College of Information | NLP | [Info](https://profiles.arizona.edu/person/bethard) |
+| Mihai Surdeanu | CS | NLP | [Info](https://profiles.arizona.edu/person/msurdeanu) |
+| Clayton Morrison | College of Information | ML | [Info](https://profiles.arizona.edu/person/claytonm) |
+| Gondy Leroy | Eller College | ML/NLP | [Info](https://profiles.arizona.edu/person/gondyleroy) | 
+| Peter Jansen | College of Information | NLP | [Info](https://profiles.arizona.edu/person/pajansen) | 
+| Jason Pacheco | CS | ML | [Info](https://www2.cs.arizona.edu/~pachecoj/) |
+| Eduardo Blanco | CS | NLP | [Info](https://www.cs.arizona.edu/person/eduardo-blanco) |
+| Ellen Riloff |  CS | | [Info](https://www2.cs.arizona.edu/~riloff/) |
+| Kwang-Sung Jun | CS | ML | [Info](https://www.cs.arizona.edu/person/kwang-sung-jun) |
+| Chicheng Zhang | CS | ML | [Info](https://www.cs.arizona.edu/person/chicheng-zhang) |
+| CK Chang | Astro | | [Info](https://www.as.arizona.edu/people/faculty/chi-kwan-chan) |
+| Gus Hahn Powell | Ling | NLP | [Info](https://profiles.arizona.edu/person/hahnpowell) |
+| Adarsh Pyarelal | College of Information | AI| [Info](https://infosci.arizona.edu/person/adarsh-pyarelal) |
+| Andrew Bennett | HAS | | [Info](https://has.arizona.edu/person/andrew-bennett) |
+| Eung-Joo Lee | ECE | Computer Vision | [Info](https://ece.engineering.arizona.edu/faculty-staff/faculty/eung-joo-lee) |
+
+
+
+***
+
 Updated: 7/10/2024
 
 University of Arizona [DataLab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2024.
