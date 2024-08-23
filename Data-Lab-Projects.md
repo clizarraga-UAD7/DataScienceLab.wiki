@@ -141,7 +141,7 @@
 **dev-tools**
 
 * [DVC Extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=Iterative.dvc)
-* [OpenDevin](https://opendevin.github.io/OpenDevin/). Code Less, Make More.
+* [OpenHands](https://github.com/All-Hands-AI/OpenHands). 
 * [Pandas-AI](https://github.com/Sinaptik-AI/pandas-ai)
 * [Google NotebookLM](https://notebooklm.google/). AI research assistant.
 * [Thread Jupyter Notebook](https://github.com/squaredtechnologies/thread). An AI-powered Python notebook built in React.
