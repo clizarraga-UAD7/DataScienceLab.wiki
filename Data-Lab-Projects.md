@@ -84,6 +84,7 @@
 
 * [AGILE Platform: A Deep Learning-Powered Approach to Accelerate LNP Development for mRNA Delivery](https://www.biorxiv.org/content/10.1101/2023.06.01.543345v1) ([Github](https://github.com/bowang-lab/AGILE))
 * [A guide to artificial intelligence for cancer researchers](https://www.nature.com/articles/s41568-024-00694-7)
+* [Genome Browser](https://genome.ucsc.edu/index.html)
 * [Keypoint-MoSeq: parsing behavior by linking point tracking to pose dynamics](https://www.nature.com/articles/s41592-024-02318-2)
 * [Language models for biological research: a primer](https://www.nature.com/articles/s41592-024-02354-y)
 * [Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools](https://www.nature.com/articles/s41592-024-02319-1)
@@ -94,6 +95,11 @@
 * [Kolmogorov Arnold Informed neural network: A physics-informed deep learning framework for solving PDEs based on Kolmogorov Arnold Networks](https://arxiv.org/abs/2406.11045)
 * [TU Munich. Physics-based Simulation group](https://ge.in.tum.de/)
 * [The Unreasonable Effectiveness of Solving Inverse Problems with Neural Networks](https://arxiv.org/abs/2408.08119)
+
+**Speech to Text**
+
+* [maidr.](https://github.com/xability/maidr) Multimodal Access and Interactive Data Representation.
+* [Whisper-Speech](https://github.com/collabora/WhisperSpeech).
 
 
 **Microsoft AI lessons**
