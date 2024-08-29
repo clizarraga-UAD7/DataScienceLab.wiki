@@ -198,6 +198,7 @@
 * [Facenet PyTorch](https://github.com/timesler/facenet-pytorch)
 * [**DeepLabCut**](https://www.mackenziemathislab.org/deeplabcut). Software package for animal pose estimation.
 * [**Neuromatch Deep Learning Course**](https://deeplearning.neuromatch.io/tutorials/intro.html)
+* [Ultralytics](https://pypi.org/project/ultralytics/). Ultralytics YOLOv8 for SOTA object detection, multi-object tracking, instance segmentation, pose estimation and image classification.
 
 **Google MediaPipe**
 
