@@ -28,6 +28,19 @@ Here we gather a list of digital resources to try to keep track of Deep Learning
 * [Ahead of AI](https://substack.com/@rasbt). Sebastian Raschka.
 * [Ahead of AI #10: **State of Computer Vision 2023**](https://magazine.sebastianraschka.com/p/ahead-of-ai-10-state-of-computer). Sebastian Raschka. 
 
+## Blogs
+
+* [Chip Huyen](https://huyenchip.com/blog/)
+* [Eugen Yan](https://eugeneyan.com/writing/)
+* [Lil'Log](https://lilianweng.github.io/)
+* [Sebastian Raschka](https://sebastianraschka.com/)
+* [Simon Willison](https://simonwillison.net/)
+* [Andrej Karpathy](https://karpathy.github.io/)
+* [Nathan Lambert](https://www.interconnects.ai/)
+* [Ethan Mollick](https://www.oneusefulthing.org/)
+* [Gwern](https://gwern.net/)
+* [Sebastian Ruder](https://www.ruder.io/)
+
 ## Recommended Courses
 
 ### LLMs
